@@ -1,0 +1,386 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-GLS01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Soda-lime float glass, 4 mm",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Soda-lime float glass",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Delivery of batch raw materials",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 250,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Batch weighing and mixing",
+   "flows": [
+    {
+     "name": "Silica sand",
+     "amount": 620,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Soda ash",
+     "amount": 190,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Dolomite",
+     "amount": 160,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Limestone",
+     "amount": 50,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sodium sulfate",
+     "amount": 8,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cullet",
+     "amount": 200,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Melting and refining in the furnace",
+   "flows": [
+    {
+     "name": "Natural gas for the furnace",
+     "amount": 6500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from gas combustion",
+     "amount": 365,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "CO2 from carbonate decomposition",
+     "amount": 185,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Nitrogen oxides",
+     "amount": 2.5,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Sulfur dioxide",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Dust",
+     "amount": 0.2,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Forming on the tin float bath",
+   "flows": [
+    {
+     "name": "Nitrogen",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Hydrogen",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Tin (make-up)",
+     "amount": 0.01,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Annealing in the lehr",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cutting and inspection",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Internal cullet returned to the batch",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Stacking on stillages and dispatch",
+   "flows": [
+    {
+     "name": "Steel stillages (reused)",
+     "amount": 5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Interleaving powder",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Natural gas for the furnace",
+   "amount": 6500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Silica sand",
+   "amount": 620,
+   "unit": "kg"
+  },
+  {
+   "name": "Soda ash",
+   "amount": 190,
+   "unit": "kg"
+  },
+  {
+   "name": "CO2 from carbonate decomposition",
+   "amount": 185,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 115,
+   "unit": "kWh"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Delivery of batch raw materials",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Batch weighing and mixing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Melting and refining in the furnace",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Forming on the tin float bath",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Annealing in the lehr",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Cutting and inspection",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Stacking on stillages and dispatch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "CO2 from carbonate decomposition",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "CO2 from gas combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Cullet",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Dolomite",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Dust",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Hydrogen",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Interleaving powder",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Internal cullet returned to the batch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Limestone",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Natural gas for the furnace",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Nitrogen",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Nitrogen oxides",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Silica sand",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Soda ash",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Sodium sulfate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Steel stillages (reused)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Sulfur dioxide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Tin (make-up)",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1"
+  ],
+  "members_with_mass": 1,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

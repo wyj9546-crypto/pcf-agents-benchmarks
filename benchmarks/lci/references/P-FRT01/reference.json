@@ -1,0 +1,303 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-FRT01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Ammonium nitrate fertiliser, 33.5% N, bulk",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Ammonium nitrate",
+   "parent_id": "product",
+   "reference_mass_kg": 990,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Anti-caking coating",
+   "parent_id": "product",
+   "reference_mass_kg": 5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Moisture",
+   "parent_id": "product",
+   "reference_mass_kg": 5,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Ammonia synthesis by steam reforming of natural gas",
+   "flows": [
+    {
+     "name": "Natural gas (feedstock and fuel)",
+     "amount": 14000,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Process and boiler feed water",
+     "amount": 700,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from reforming and combustion",
+     "amount": 840,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Nitric acid production by ammonia oxidation",
+   "flows": [
+    {
+     "name": "Platinum-rhodium catalyst gauze (loss)",
+     "amount": 0.0001,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Nitrous oxide",
+     "amount": 0.6,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Nitrogen oxides",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Steam export",
+     "amount": 1200,
+     "unit": "MJ",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Neutralisation of nitric acid with ammonia",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Evaporation of the ammonium nitrate solution",
+   "flows": [
+    {
+     "name": "Heat (steam)",
+     "amount": 400,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Prilling, cooling and screening",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Ammonium nitrate dust",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Ammonia",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Coating with anti-caking agent",
+   "flows": [
+    {
+     "name": "Anti-caking coating",
+     "amount": 5,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage and bulk loading",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Natural gas (feedstock and fuel)",
+   "amount": 14000,
+   "unit": "MJ"
+  },
+  {
+   "name": "CO2 from reforming and combustion",
+   "amount": 840,
+   "unit": "kg"
+  },
+  {
+   "name": "Nitrous oxide",
+   "amount": 0.6,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 63,
+   "unit": "kWh"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Ammonia synthesis by steam reforming of natural gas",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Nitric acid production by ammonia oxidation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Neutralisation of nitric acid with ammonia",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Evaporation of the ammonium nitrate solution",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Prilling, cooling and screening",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Coating with anti-caking agent",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Storage and bulk loading",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Ammonia",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Ammonium nitrate dust",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Anti-caking coating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "CO2 from reforming and combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Heat (steam)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Natural gas (feedstock and fuel)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Nitrogen oxides",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Nitrous oxide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Platinum-rhodium catalyst gauze (loss)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Process and boiler feed water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Steam export",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1",
+   "c2",
+   "c3"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

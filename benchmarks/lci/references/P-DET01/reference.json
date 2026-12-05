@@ -1,0 +1,407 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-DET01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Laundry detergent powder in cartons",
+   "parent_id": null,
+   "reference_mass_kg": 1060,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Detergent powder",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c1.1",
+   "name": "Sodium sulfate",
+   "parent_id": "c1",
+   "reference_mass_kg": 300,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.2",
+   "name": "Sodium carbonate",
+   "parent_id": "c1",
+   "reference_mass_kg": 250,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.3",
+   "name": "Zeolite builder",
+   "parent_id": "c1",
+   "reference_mass_kg": 150,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.4",
+   "name": "Linear alkylbenzene sulfonate surfactant",
+   "parent_id": "c1",
+   "reference_mass_kg": 120,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.5",
+   "name": "Sodium percarbonate bleach",
+   "parent_id": "c1",
+   "reference_mass_kg": 100,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.6",
+   "name": "Sodium silicate",
+   "parent_id": "c1",
+   "reference_mass_kg": 40,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.7",
+   "name": "Enzymes, perfume and minor ingredients",
+   "parent_id": "c1",
+   "reference_mass_kg": 20,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.8",
+   "name": "Residual moisture",
+   "parent_id": "c1",
+   "reference_mass_kg": 20,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c2",
+   "name": "Cardboard cartons",
+   "parent_id": "product",
+   "reference_mass_kg": 60,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of ingredients to the plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 350,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Slurry preparation",
+   "flows": [
+    {
+     "name": "Sodium sulfate",
+     "amount": 300,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sodium carbonate",
+     "amount": 250,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Zeolite builder",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Linear alkylbenzene sulfonate surfactant",
+     "amount": 120,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sodium silicate",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Process water",
+     "amount": 350,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Spray drying in the tower",
+   "flows": [
+    {
+     "name": "Natural gas for the spray tower",
+     "amount": 1500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Water vapour",
+     "amount": 330,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Dust",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "CO2 from gas combustion",
+     "amount": 85,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Post-dosing of heat-sensitive ingredients",
+   "flows": [
+    {
+     "name": "Sodium percarbonate bleach",
+     "amount": 100,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Detergent enzymes",
+     "amount": 20,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sieving and conveying",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 8,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Filling into cartons and palletising",
+   "flows": [
+    {
+     "name": "Cardboard cartons",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the retailer",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Natural gas for the spray tower",
+   "amount": 1500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 103,
+   "unit": "kWh"
+  },
+  {
+   "name": "Sodium carbonate",
+   "amount": 250,
+   "unit": "kg"
+  },
+  {
+   "name": "Linear alkylbenzene sulfonate surfactant",
+   "amount": 120,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of ingredients to the plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Slurry preparation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Spray drying in the tower",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Post-dosing of heat-sensitive ingredients",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Sieving and conveying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Filling into cartons and palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Distribution to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "CO2 from gas combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Cardboard cartons",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Detergent enzymes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Dust",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Linear alkylbenzene sulfonate surfactant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Natural gas for the spray tower",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Sodium carbonate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Sodium percarbonate bleach",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Sodium silicate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Sodium sulfate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Water vapour",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Zeolite builder",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1060,
+  "members": [
+   "c1",
+   "c2"
+  ],
+  "members_with_mass": 2,
+  "sum_kg": 1060,
+  "closes": true
+ }
+}

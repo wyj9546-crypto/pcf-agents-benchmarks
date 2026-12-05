@@ -1,0 +1,640 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-TRN11",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Passenger car front wheel corner module",
+   "parent_id": null,
+   "reference_mass_kg": 23.63,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "wheel_bearing_hub_unit",
+   "name": "Wheel bearing hub unit",
+   "parent_id": "product",
+   "reference_mass_kg": 3.8,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "wheel_bearing_hub_unit.1",
+   "name": "Wheel bearing hub unit: forged steel hub and bearing rings",
+   "parent_id": "wheel_bearing_hub_unit",
+   "reference_mass_kg": 3.2,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "wheel_bearing_hub_unit.2",
+   "name": "Wheel bearing hub unit: steel balls and cage",
+   "parent_id": "wheel_bearing_hub_unit",
+   "reference_mass_kg": 0.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "wheel_bearing_hub_unit.3",
+   "name": "Wheel bearing hub unit: grease and rubber seals",
+   "parent_id": "wheel_bearing_hub_unit",
+   "reference_mass_kg": 0.1,
+   "material_class": "plastic",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "brake_disc",
+   "name": "Brake disc",
+   "parent_id": "product",
+   "reference_mass_kg": 8.5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "brake_disc.1",
+   "name": "Brake disc: cast iron ventilated brake disc",
+   "parent_id": "brake_disc",
+   "reference_mass_kg": 8.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "brake_caliper",
+   "name": "Brake caliper",
+   "parent_id": "product",
+   "reference_mass_kg": 6.05,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "brake_caliper.1",
+   "name": "Brake caliper: cast iron caliper housing and bracket",
+   "parent_id": "brake_caliper",
+   "reference_mass_kg": 4.8,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "brake_caliper.2",
+   "name": "Brake caliper: aluminium pistons",
+   "parent_id": "brake_caliper",
+   "reference_mass_kg": 0.3,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "brake_caliper.3",
+   "name": "Brake caliper: brake pads with steel backing plates",
+   "parent_id": "brake_caliper",
+   "reference_mass_kg": 0.9,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "brake_caliper.4",
+   "name": "Brake caliper: rubber seals and boots",
+   "parent_id": "brake_caliper",
+   "reference_mass_kg": 0.05,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "steering_knuckle",
+   "name": "Steering knuckle",
+   "parent_id": "product",
+   "reference_mass_kg": 4.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "steering_knuckle.1",
+   "name": "Steering knuckle: cast aluminium knuckle",
+   "parent_id": "steering_knuckle",
+   "reference_mass_kg": 4.2,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "die casting and machining",
+   "process_kwh_per_kg": 4.0
+  },
+  {
+   "node_id": "sensor_and_small_parts",
+   "name": "Sensor and small parts",
+   "parent_id": "product",
+   "reference_mass_kg": 1.08,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "sensor_and_small_parts.1",
+   "name": "Sensor and small parts: wheel speed sensor with cable",
+   "parent_id": "sensor_and_small_parts",
+   "reference_mass_kg": 0.08,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "sensor_and_small_parts.1.1",
+   "name": "Sensor and small parts: wheel speed sensor polyamide housing",
+   "parent_id": "sensor_and_small_parts.1",
+   "reference_mass_kg": 0.024,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "sensor_and_small_parts.1.2",
+   "name": "Sensor and small parts: wheel speed sensor copper coil and cable",
+   "parent_id": "sensor_and_small_parts.1",
+   "reference_mass_kg": 0.04,
+   "primary_partition_member": false,
+   "material_class": "copper"
+  },
+  {
+   "node_id": "sensor_and_small_parts.1.3",
+   "name": "Sensor and small parts: wheel speed sensor steel core",
+   "parent_id": "sensor_and_small_parts.1",
+   "reference_mass_kg": 0.016,
+   "primary_partition_member": false,
+   "material_class": "steel"
+  },
+  {
+   "node_id": "sensor_and_small_parts.2",
+   "name": "Sensor and small parts: steel dust shield",
+   "parent_id": "sensor_and_small_parts",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "sensor_and_small_parts.3",
+   "name": "Sensor and small parts: steel bolts",
+   "parent_id": "sensor_and_small_parts",
+   "reference_mass_kg": 0.6,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Wheel bearing hub unit: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 11.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 9.6,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.256,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Wheel bearing hub unit: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.3,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.02,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.04,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brake disc: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 25.5,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 42.5,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.68,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brake caliper: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 14.4,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 24.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.384,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brake caliper: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.45,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.012,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.024,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brake caliper: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.54,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.036,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.072,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Steering knuckle: die casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 16.8,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for melting",
+     "amount": 21.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.336,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sensor and small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.04,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.08,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.1,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.15,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.08,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0064,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 7.09,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 12.01,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.236,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.769,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.321,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.128,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.064,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 11.81,
+     "unit": "tkm"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Wheel bearing hub unit: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Wheel bearing hub unit: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Brake disc: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Brake caliper: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Brake caliper: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Brake caliper: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Steering knuckle: die casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Sensor and small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Coke for melting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Natural gas for melting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 4.5,
+  "plastic": 0.174,
+  "steel": 18.916,
+  "copper": 0.04
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 23.63,
+  "members": [
+   "wheel_bearing_hub_unit",
+   "brake_disc",
+   "brake_caliper",
+   "steering_knuckle",
+   "sensor_and_small_parts"
+  ],
+  "members_with_mass": 5,
+  "sum_kg": 23.63,
+  "closes": true
+ }
+}

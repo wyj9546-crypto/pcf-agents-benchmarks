@@ -1,0 +1,2043 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "B-DSK01",
+ "source_type": "public_dataset",
+ "source_family": "Babbitt et al. 2020 laboratory teardown",
+ "source_citation": "Babbitt, Madaka, Althaf, Kasulaitis, Ryen (2020) Scientific Data 7:251; figshare 10.6084/m9.figshare.11306792 v4",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "HP Compaq 6000 (2009)",
+   "parent_id": null,
+   "reference_mass_kg": 9.5099,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 18,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "access_panel",
+   "name": "Access panel",
+   "parent_id": "product",
+   "reference_mass_kg": 1.105,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 4,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "access_panel.steel.steel_sheet_parts_and_screws",
+   "name": "Access panel: steel sheet parts and screws",
+   "parent_id": "access_panel",
+   "reference_mass_kg": 1.10262,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 4,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "access_panel.plastic.housing_parts_abs_pc_plastic",
+   "name": "Access panel: housing parts (ABS/PC plastic)",
+   "parent_id": "access_panel",
+   "reference_mass_kg": 0.00238,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 4,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "bottom_casing",
+   "name": "Bottom casing (housing parts (ABS/PC plastic))",
+   "parent_id": "product",
+   "reference_mass_kg": 4.5359,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 5,
+    "column": "Total mass (g)"
+   },
+   "material_class": "plastic",
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "front_bezel",
+   "name": "Front bezel (housing parts (ABS/PC plastic))",
+   "parent_id": "product",
+   "reference_mass_kg": 0.2429,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 6,
+    "column": "Total mass (g)"
+   },
+   "material_class": "plastic",
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "hard_drive",
+   "name": "Hard drive",
+   "parent_id": "product",
+   "reference_mass_kg": 0.38379,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "hard_drive.aluminum.die_cast_aluminium_base",
+   "name": "Hard drive: die-cast aluminium base",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.19185,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "die casting and machining",
+   "process_kwh_per_kg": 4.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "hard_drive.aluminum.aluminium_actuator_arm_and_spacers",
+   "name": "Hard drive: aluminium actuator arm and spacers",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.06395,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "hard_drive.copper.voice_coil_copper_winding",
+   "name": "Hard drive: voice coil copper winding",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.02029,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "hard_drive.steel.stainless_steel_cover",
+   "name": "Hard drive: stainless steel cover",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.03074,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "hard_drive.steel.steel_screws_and_spindle_motor_parts",
+   "name": "Hard drive: steel screws and spindle motor parts",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.01656,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "hard_drive.plastic.plastic_parts",
+   "name": "Hard drive: ABS plastic parts",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.0207,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board",
+   "name": "Hard drive: hard drive controller board",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.0167,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.1",
+   "name": "Hard drive: hard drive controller board: bare printed circuit board",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.007014,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.2",
+   "name": "Hard drive: hard drive controller board: integrated circuit packages (chips)",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.00167,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.3",
+   "name": "Hard drive: hard drive controller board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.002672,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.4",
+   "name": "Hard drive: hard drive controller board: connectors and sockets",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.003674,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.5",
+   "name": "Hard drive: hard drive controller board: solder",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.000501,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.pcb.hard_drive_controller_board.6",
+   "name": "Hard drive: hard drive controller board: board-mounted steel shields",
+   "parent_id": "hard_drive.pcb.hard_drive_controller_board",
+   "reference_mass_kg": 0.001169,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "hard_drive.others.neodymium_magnets",
+   "name": "Hard drive: neodymium magnets",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.0115,
+   "material_class": null,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Others"
+   }
+  },
+  {
+   "node_id": "hard_drive.others.disk_platters_glass_or_aluminium_coated",
+   "name": "Hard drive: disk platters (aluminium, coated)",
+   "parent_id": "hard_drive",
+   "reference_mass_kg": 0.0115,
+   "material_class": null,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 7,
+    "column": "Others"
+   }
+  },
+  {
+   "node_id": "heat_sink",
+   "name": "Heat sink",
+   "parent_id": "product",
+   "reference_mass_kg": 0.2915,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 8,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "heat_sink.aluminum.aluminium_fins_and_base",
+   "name": "Heat sink: aluminium fins and base",
+   "parent_id": "heat_sink",
+   "reference_mass_kg": 0.21139,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "extrusion, brazing and assembly",
+   "process_kwh_per_kg": 2.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 8,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "heat_sink.copper.copper_heat_pipes_and_base_plate",
+   "name": "Heat sink: copper heat pipes and base plate",
+   "parent_id": "heat_sink",
+   "reference_mass_kg": 0.0288,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "extrusion, brazing and assembly",
+   "process_kwh_per_kg": 2.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 8,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "heat_sink.steel.steel_parts",
+   "name": "Heat sink: steel parts",
+   "parent_id": "heat_sink",
+   "reference_mass_kg": 0.05131,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 8,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "motherboard",
+   "name": "Motherboard",
+   "parent_id": "product",
+   "reference_mass_kg": 0.5885,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "motherboard.steel.steel_parts",
+   "name": "Motherboard: steel parts",
+   "parent_id": "motherboard",
+   "reference_mass_kg": 0.0076,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "motherboard.board",
+   "name": "Motherboard: main circuit board assembly",
+   "parent_id": "motherboard",
+   "reference_mass_kg": 0.5809,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.bare_printed_circuit_board",
+   "name": "Motherboard: bare printed circuit board",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.24398,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.integrated_circuit_packages_chips",
+   "name": "Motherboard: integrated circuit packages (chips)",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.05809,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Motherboard: passive components (capacitors, resistors, inductors)",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.09294,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.connectors_and_sockets",
+   "name": "Motherboard: connectors and sockets",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.1278,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.solder",
+   "name": "Motherboard: solder",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.01743,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Motherboard: board-mounted steel shields",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.04066,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard_fan",
+   "name": "Motherboard fan",
+   "parent_id": "product",
+   "reference_mass_kg": 0.17891,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.aluminum.aluminium_cover",
+   "name": "Motherboard fan: aluminium cover",
+   "parent_id": "motherboard_fan",
+   "reference_mass_kg": 0.01025,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.copper.motor_copper_winding",
+   "name": "Motherboard fan: motor copper winding",
+   "parent_id": "motherboard_fan",
+   "reference_mass_kg": 0.01007,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.steel.steel_shaft_and_bearing",
+   "name": "Motherboard fan: steel shaft and bearing",
+   "parent_id": "motherboard_fan",
+   "reference_mass_kg": 0.01658,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.plastic.fan_blades_and_frame_pbt_plastic",
+   "name": "Motherboard fan: fan blades and frame (PBT plastic)",
+   "parent_id": "motherboard_fan",
+   "reference_mass_kg": 0.14052,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board",
+   "name": "Motherboard fan: fan driver board",
+   "parent_id": "motherboard_fan",
+   "reference_mass_kg": 0.00149,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.1",
+   "name": "Motherboard fan: fan driver board: bare printed circuit board",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000626,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.2",
+   "name": "Motherboard fan: fan driver board: integrated circuit packages (chips)",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000149,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.3",
+   "name": "Motherboard fan: fan driver board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000238,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.4",
+   "name": "Motherboard fan: fan driver board: connectors and sockets",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000328,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.5",
+   "name": "Motherboard fan: fan driver board: solder",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 4.5e-05,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_fan.pcb.fan_driver_board.6",
+   "name": "Motherboard fan: fan driver board: board-mounted steel shields",
+   "parent_id": "motherboard_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000104,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "motherboard_port",
+   "name": "Motherboard Port",
+   "parent_id": "product",
+   "reference_mass_kg": 0.1006,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 11,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "motherboard_port.aluminum.aluminium_parts",
+   "name": "Motherboard Port: aluminium parts",
+   "parent_id": "motherboard_port",
+   "reference_mass_kg": 0.01276,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 11,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "motherboard_port.copper.copper_parts_and_wire",
+   "name": "Motherboard Port: copper parts and wire",
+   "parent_id": "motherboard_port",
+   "reference_mass_kg": 0.02443,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 11,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "motherboard_port.steel.steel_parts",
+   "name": "Motherboard Port: steel parts",
+   "parent_id": "motherboard_port",
+   "reference_mass_kg": 0.0009,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 11,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "motherboard_port.plastic.plastic_parts",
+   "name": "Motherboard Port: ABS plastic parts",
+   "parent_id": "motherboard_port",
+   "reference_mass_kg": 0.06251,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 11,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "optical_drive",
+   "name": "Optical drive",
+   "parent_id": "product",
+   "reference_mass_kg": 0.67231,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 12,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "optical_drive.copper.motor_copper_windings_and_flat_cable",
+   "name": "Optical drive: motor copper windings and flat cable",
+   "parent_id": "optical_drive",
+   "reference_mass_kg": 0.02322,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 12,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "optical_drive.steel.steel_chassis_rails_and_spindle_motor_pa",
+   "name": "Optical drive: steel chassis, rails and spindle motor parts",
+   "parent_id": "optical_drive",
+   "reference_mass_kg": 0.4464,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 12,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "optical_drive.plastic.tray_and_front_panel_abs_plastic",
+   "name": "Optical drive: tray and front panel (ABS plastic)",
+   "parent_id": "optical_drive",
+   "reference_mass_kg": 0.16979,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 12,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board",
+   "name": "Optical drive: optical drive controller board",
+   "parent_id": "optical_drive",
+   "reference_mass_kg": 0.0329,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 12,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.1",
+   "name": "Optical drive: optical drive controller board: bare printed circuit board",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.013818,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.2",
+   "name": "Optical drive: optical drive controller board: integrated circuit packages (chips)",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.00329,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.3",
+   "name": "Optical drive: optical drive controller board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.005264,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.4",
+   "name": "Optical drive: optical drive controller board: connectors and sockets",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.007238,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.5",
+   "name": "Optical drive: optical drive controller board: solder",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.000987,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "optical_drive.pcb.optical_drive_controller_board.6",
+   "name": "Optical drive: optical drive controller board: board-mounted steel shields",
+   "parent_id": "optical_drive.pcb.optical_drive_controller_board",
+   "reference_mass_kg": 0.002303,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "power_supply",
+   "name": "Power supply",
+   "parent_id": "product",
+   "reference_mass_kg": 1.2645,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "power_supply.steel.steel_enclosure",
+   "name": "Power supply: steel enclosure",
+   "parent_id": "power_supply",
+   "reference_mass_kg": 0.7312,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "power_supply.board",
+   "name": "Power supply: main circuit board assembly",
+   "parent_id": "power_supply",
+   "reference_mass_kg": 0.5333,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.bare_printed_circuit_board",
+   "name": "Power supply: bare printed circuit board",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.22399,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.integrated_circuit_packages_chips",
+   "name": "Power supply: integrated circuit packages (chips)",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.05333,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Power supply: passive components (capacitors, resistors, inductors)",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.08533,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.connectors_and_sockets",
+   "name": "Power supply: connectors and sockets",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.11733,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.solder",
+   "name": "Power supply: solder",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.016,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_supply.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Power supply: board-mounted steel shields",
+   "parent_id": "power_supply.board",
+   "reference_mass_kg": 0.03733,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 13,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "power_switch",
+   "name": "Power switch",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0106,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 14,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "power_switch.copper.copper_parts_and_wire",
+   "name": "Power switch: copper parts and wire",
+   "parent_id": "power_switch",
+   "reference_mass_kg": 0.0017,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 14,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "power_switch.plastic.plastic_parts",
+   "name": "Power switch: ABS plastic parts",
+   "parent_id": "power_switch",
+   "reference_mass_kg": 0.0089,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 14,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "rear_fan",
+   "name": "Rear fan",
+   "parent_id": "product",
+   "reference_mass_kg": 0.10471,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "rear_fan.aluminum.aluminium_cover",
+   "name": "Rear fan: aluminium cover",
+   "parent_id": "rear_fan",
+   "reference_mass_kg": 0.01027,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "rear_fan.copper.motor_copper_winding",
+   "name": "Rear fan: motor copper winding",
+   "parent_id": "rear_fan",
+   "reference_mass_kg": 0.01009,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "rear_fan.steel.steel_shaft_and_bearing",
+   "name": "Rear fan: steel shaft and bearing",
+   "parent_id": "rear_fan",
+   "reference_mass_kg": 0.01892,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "rear_fan.plastic.fan_blades_and_frame_pbt_plastic",
+   "name": "Rear fan: fan blades and frame (PBT plastic)",
+   "parent_id": "rear_fan",
+   "reference_mass_kg": 0.06394,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board",
+   "name": "Rear fan: fan driver board",
+   "parent_id": "rear_fan",
+   "reference_mass_kg": 0.00149,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 15,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.1",
+   "name": "Rear fan: fan driver board: bare printed circuit board",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000626,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.2",
+   "name": "Rear fan: fan driver board: integrated circuit packages (chips)",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000149,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.3",
+   "name": "Rear fan: fan driver board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000238,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.4",
+   "name": "Rear fan: fan driver board: connectors and sockets",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000328,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.5",
+   "name": "Rear fan: fan driver board: solder",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 4.5e-05,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "rear_fan.pcb.fan_driver_board.6",
+   "name": "Rear fan: fan driver board: board-mounted steel shields",
+   "parent_id": "rear_fan.pcb.fan_driver_board",
+   "reference_mass_kg": 0.000104,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "speaker",
+   "name": "Speaker",
+   "parent_id": "product",
+   "reference_mass_kg": 0.03062,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 16,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "speaker.aluminum.aluminium_parts",
+   "name": "Speaker: aluminium parts",
+   "parent_id": "speaker",
+   "reference_mass_kg": 0.0277,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 16,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "speaker.copper.voice_coil_copper_wire",
+   "name": "Speaker: voice coil copper wire",
+   "parent_id": "speaker",
+   "reference_mass_kg": 0.00112,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 16,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "speaker.steel.steel_frame_and_yoke",
+   "name": "Speaker: steel frame and yoke",
+   "parent_id": "speaker",
+   "reference_mass_kg": 0.0018,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Traditional desktop",
+    "row": 16,
+    "column": "Steel"
+   }
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Access panel: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.662,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0441,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0882,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Bottom casing (housing parts (ABS/PC plastic)): injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 6.804,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.3629,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Front bezel (housing parts (ABS/PC plastic)): injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.364,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0194,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Hard drive: die casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.767,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for melting and holding",
+     "amount": 0.96,
+     "unit": "MJ"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.0153,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Hard drive: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.083,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0005,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0013,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Heat sink: extrusion, brazing and assembly",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.0192,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Motherboard: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 2.904,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0174,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0465,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Motherboard fan: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.211,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0112,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Motherboard fan: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.007,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0001,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Optical drive: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.268,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0179,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0357,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Optical drive: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.255,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0136,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Optical drive: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.164,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.001,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0026,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supply: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.439,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0292,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0585,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supply: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 2.667,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0427,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Rear fan: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.007,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0001,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.238,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0127,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.187,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.005,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.01,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.091,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0073,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.087,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0058,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0116,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 2.85,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 4.95,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.095,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the device",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 1.1,
+     "unit": "kg"
+    },
+    {
+     "name": "Moulded pulp cushioning",
+     "amount": 0.6,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene bags and film",
+     "amount": 0.08,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and leaflets",
+     "amount": 0.22,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 4.75,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 126.6,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution within the United States to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 17.26,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the device over 5 years",
+   "flows": [
+    {
+     "name": "Electricity from the US grid in use",
+     "amount": 750,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded device",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 1.9,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Manual dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 0.571,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 3.073
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "flows": [
+    {
+     "name": "Circuit boards sent to smelting",
+     "amount": 1.167,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics",
+   "flows": [
+    {
+     "name": "Waste plastics to incineration",
+     "amount": 5.248,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste paper and cardboard",
+     "amount": 1.8,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Access panel: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Bottom casing (housing parts (ABS/PC plastic)): injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Front bezel (housing parts (ABS/PC plastic)): injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Hard drive: die casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Hard drive: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Heat sink: extrusion, brazing and assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Motherboard: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Motherboard fan: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Motherboard fan: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Optical drive: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Optical drive: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Optical drive: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Power supply: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Power supply: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Rear fan: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Small parts: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Packaging of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Distribution within the United States to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Use of the device over 5 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Collection and transport of the discarded device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Manual dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Incineration of plastics",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Circuit boards sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Electricity from the US grid in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Moulded pulp cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Natural gas for melting and holding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Polyethylene bags and film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Printed manual and leaflets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_54",
+   "name": "Waste paper and cardboard",
+   "stage": null
+  },
+  {
+   "process_id": "outside_55",
+   "name": "Waste plastics to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_56",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 0.52818,
+  "copper": 0.11971,
+  "pcb": 1.16679,
+  "plastic": 5.24754,
+  "steel": 2.42463
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 9.5099,
+  "members": [
+   "access_panel",
+   "bottom_casing",
+   "front_bezel",
+   "hard_drive",
+   "heat_sink",
+   "motherboard",
+   "motherboard_fan",
+   "motherboard_port",
+   "optical_drive",
+   "power_supply",
+   "power_switch",
+   "rear_fan",
+   "speaker"
+  ],
+  "members_with_mass": 13,
+  "sum_kg": 9.5098,
+  "closes": true
+ }
+}

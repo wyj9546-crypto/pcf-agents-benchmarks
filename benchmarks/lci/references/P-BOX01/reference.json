@@ -1,0 +1,376 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-BOX01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Corrugated cardboard boxes, single wall",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Kraftliner (outer liner)",
+   "parent_id": "product",
+   "reference_mass_kg": 270,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Testliner (inner liner, recycled)",
+   "parent_id": "product",
+   "reference_mass_kg": 320,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Recycled fluting medium",
+   "parent_id": "product",
+   "reference_mass_kg": 330,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Starch adhesive (dry matter)",
+   "parent_id": "product",
+   "reference_mass_kg": 25,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c5",
+   "name": "Printing ink and varnish",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c6",
+   "name": "Moisture in the board",
+   "parent_id": "product",
+   "reference_mass_kg": 52,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of paper reels and auxiliaries to the box plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Starch adhesive preparation",
+   "flows": [
+    {
+     "name": "Native starch",
+     "amount": 25,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Caustic soda",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Water",
+     "amount": 100,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Corrugating: fluting, gluing and drying on the corrugator",
+   "flows": [
+    {
+     "name": "Kraftliner",
+     "amount": 300,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Testliner",
+     "amount": 355,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Fluting medium",
+     "amount": 370,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas for steam",
+     "amount": 1100,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Converting: printing, die-cutting, folding and gluing",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 50,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Printing ink",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Water for washing the print units",
+     "amount": 400,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 300,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Baling of trim and reject board",
+   "flows": [
+    {
+     "name": "Trim and reject board to recycling",
+     "amount": 110,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Palletising and wrapping",
+   "flows": [
+    {
+     "name": "Wooden pallets",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film (LDPE)",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Strapping (PP)",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Diesel for forklifts",
+     "amount": 20,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Transport of the boxes to the customer",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 250,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Natural gas for steam",
+   "amount": 1100,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 110,
+   "unit": "kWh"
+  },
+  {
+   "name": "Fluting medium",
+   "amount": 370,
+   "unit": "kg"
+  },
+  {
+   "name": "Trim and reject board to recycling",
+   "amount": 110,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of paper reels and auxiliaries to the box plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Starch adhesive preparation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Corrugating: fluting, gluing and drying on the corrugator",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Converting: printing, die-cutting, folding and gluing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Baling of trim and reject board",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Palletising and wrapping",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Transport of the boxes to the customer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Caustic soda",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Diesel for forklifts",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Fluting medium",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Kraftliner",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Native starch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Natural gas for steam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Printing ink",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Strapping (PP)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Stretch film (LDPE)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Testliner",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Trim and reject board to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Wastewater to treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Water for washing the print units",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6"
+  ],
+  "members_with_mass": 6,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

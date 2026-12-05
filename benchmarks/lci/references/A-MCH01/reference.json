@@ -1,0 +1,1503 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-MCH01",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Crawler hydraulic excavator, 22 t class",
+   "parent_id": null,
+   "reference_mass_kg": 21759.0,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "undercarriage",
+   "name": "Undercarriage",
+   "parent_id": "product",
+   "reference_mass_kg": 6350.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "undercarriage.1",
+   "name": "Undercarriage: steel track frames",
+   "parent_id": "undercarriage",
+   "reference_mass_kg": 2100.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "undercarriage.2",
+   "name": "Undercarriage: steel track chains and shoes",
+   "parent_id": "undercarriage",
+   "reference_mass_kg": 2700.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "undercarriage.3",
+   "name": "Undercarriage: forged steel rollers and idlers",
+   "parent_id": "undercarriage",
+   "reference_mass_kg": 1300.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "undercarriage.4",
+   "name": "Undercarriage: steel sprockets",
+   "parent_id": "undercarriage",
+   "reference_mass_kg": 250.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "upper_frame",
+   "name": "Upper frame",
+   "parent_id": "product",
+   "reference_mass_kg": 2720.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "upper_frame.1",
+   "name": "Upper frame: steel main frame",
+   "parent_id": "upper_frame",
+   "reference_mass_kg": 2300.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "upper_frame.2",
+   "name": "Upper frame: forged steel slew bearing",
+   "parent_id": "upper_frame",
+   "reference_mass_kg": 420.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "counterweight",
+   "name": "Counterweight",
+   "parent_id": "product",
+   "reference_mass_kg": 4200.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "counterweight.1",
+   "name": "Counterweight: cast iron counterweight",
+   "parent_id": "counterweight",
+   "reference_mass_kg": 4200.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "working_equipment",
+   "name": "Working equipment",
+   "parent_id": "product",
+   "reference_mass_kg": 3750.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "working_equipment.1",
+   "name": "Working equipment: steel boom",
+   "parent_id": "working_equipment",
+   "reference_mass_kg": 1700.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "working_equipment.2",
+   "name": "Working equipment: steel arm",
+   "parent_id": "working_equipment",
+   "reference_mass_kg": 950.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "working_equipment.3",
+   "name": "Working equipment: steel bucket with teeth",
+   "parent_id": "working_equipment",
+   "reference_mass_kg": 880.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "working_equipment.4",
+   "name": "Working equipment: steel pins and bushings",
+   "parent_id": "working_equipment",
+   "reference_mass_kg": 220.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "engine",
+   "name": "Engine",
+   "parent_id": "product",
+   "reference_mass_kg": 637.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "engine.1",
+   "name": "Engine: cast iron engine block and head",
+   "parent_id": "engine",
+   "reference_mass_kg": 380.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "engine.2",
+   "name": "Engine: forged steel crankshaft and connecting rods",
+   "parent_id": "engine",
+   "reference_mass_kg": 90.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "engine.3",
+   "name": "Engine: aluminium engine parts",
+   "parent_id": "engine",
+   "reference_mass_kg": 40.0,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "engine.4",
+   "name": "Engine: cast iron turbocharger",
+   "parent_id": "engine",
+   "reference_mass_kg": 15.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "engine.5",
+   "name": "Engine: engine control unit",
+   "parent_id": "engine",
+   "reference_mass_kg": 2.0,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "engine.5.1",
+   "name": "Engine: die-cast aluminium control unit housings",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.8,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "engine.5.2",
+   "name": "Engine: bare printed circuit boards",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.5,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "engine.5.3",
+   "name": "Engine: integrated circuit packages (chips)",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.12,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "engine.5.4",
+   "name": "Engine: passive components (capacitors, resistors, inductors)",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.2,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "engine.5.5",
+   "name": "Engine: connectors and sockets",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.3,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "engine.5.6",
+   "name": "Engine: solder",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.04,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "engine.5.7",
+   "name": "Engine: plastic covers and seals",
+   "parent_id": "engine.5",
+   "reference_mass_kg": 0.04,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "engine.6",
+   "name": "Engine: stainless steel exhaust aftertreatment",
+   "parent_id": "engine",
+   "reference_mass_kg": 110.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "hydraulic_system",
+   "name": "Hydraulic system",
+   "parent_id": "product",
+   "reference_mass_kg": 2040.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "hydraulic_system.1",
+   "name": "Hydraulic system: cast iron hydraulic pumps",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 200.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "hydraulic_system.2",
+   "name": "Hydraulic system: cast iron main control valve",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 190.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "hydraulic_system.3",
+   "name": "Hydraulic system: steel hydraulic cylinders",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 1050.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "hydraulic_system.4",
+   "name": "Hydraulic system: rubber hoses with steel braid",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 180.0,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "hydraulic_system.5",
+   "name": "Hydraulic system: steel hydraulic tank",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 140.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "hydraulic_system.6",
+   "name": "Hydraulic system: hydraulic oil",
+   "parent_id": "hydraulic_system",
+   "reference_mass_kg": 280.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "swing_and_travel_drives",
+   "name": "Swing and travel drives",
+   "parent_id": "product",
+   "reference_mass_kg": 1010.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "swing_and_travel_drives.1",
+   "name": "Swing and travel drives: steel swing motor and gearbox",
+   "parent_id": "swing_and_travel_drives",
+   "reference_mass_kg": 330.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "swing_and_travel_drives.2",
+   "name": "Swing and travel drives: steel travel motors and final drives",
+   "parent_id": "swing_and_travel_drives",
+   "reference_mass_kg": 680.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "cab",
+   "name": "Cab",
+   "parent_id": "product",
+   "reference_mass_kg": 490.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cab.1",
+   "name": "Cab: steel cab structure",
+   "parent_id": "cab",
+   "reference_mass_kg": 330.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "cab.2",
+   "name": "Cab: glazing",
+   "parent_id": "cab",
+   "reference_mass_kg": 70.0,
+   "material_class": "glass",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "cab.3",
+   "name": "Cab: seat and PP interior trim",
+   "parent_id": "cab",
+   "reference_mass_kg": 55.0,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "cab.4",
+   "name": "Cab: aluminium air conditioning unit",
+   "parent_id": "cab",
+   "reference_mass_kg": 35.0,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "cooling_and_fuel",
+   "name": "Cooling and fuel",
+   "parent_id": "product",
+   "reference_mass_kg": 255.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cooling_and_fuel.1",
+   "name": "Cooling and fuel: aluminium radiators and coolers",
+   "parent_id": "cooling_and_fuel",
+   "reference_mass_kg": 85.0,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "cooling_and_fuel.2",
+   "name": "Cooling and fuel: steel fuel tank",
+   "parent_id": "cooling_and_fuel",
+   "reference_mass_kg": 150.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "cooling_and_fuel.3",
+   "name": "Cooling and fuel: plastic fan and shroud",
+   "parent_id": "cooling_and_fuel",
+   "reference_mass_kg": 20.0,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "electrical",
+   "name": "Electrical",
+   "parent_id": "product",
+   "reference_mass_kg": 162.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "electrical.1",
+   "name": "Electrical: lead-acid batteries",
+   "parent_id": "electrical",
+   "reference_mass_kg": 90.0,
+   "material_class": "battery_cells",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "electrical.2",
+   "name": "Electrical: alternator and starter copper windings",
+   "parent_id": "electrical",
+   "reference_mass_kg": 12.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "electrical.3",
+   "name": "Electrical: wiring harness",
+   "parent_id": "electrical",
+   "reference_mass_kg": 45.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "electrical.4",
+   "name": "Electrical: control units and monitor",
+   "parent_id": "electrical",
+   "reference_mass_kg": 9.0,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "electrical.4.1",
+   "name": "Electrical: die-cast aluminium control unit housings",
+   "parent_id": "electrical.4",
+   "reference_mass_kg": 3.15,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "electrical.4.2",
+   "name": "Electrical: control unit circuit boards",
+   "parent_id": "electrical.4",
+   "reference_mass_kg": 3.15,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "electrical.4.2.1",
+   "name": "Electrical: control unit circuit boards: bare printed circuit board",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 1.323,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.2.2",
+   "name": "Electrical: control unit circuit boards: integrated circuit packages (chips)",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 0.315,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.2.3",
+   "name": "Electrical: control unit circuit boards: passive components (capacitors, resistors, inductors)",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 0.504,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.2.4",
+   "name": "Electrical: control unit circuit boards: connectors and sockets",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 0.693,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.2.5",
+   "name": "Electrical: control unit circuit boards: solder",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 0.0945,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.2.6",
+   "name": "Electrical: control unit circuit boards: board-mounted steel shields",
+   "parent_id": "electrical.4.2",
+   "reference_mass_kg": 0.2205,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.4.3",
+   "name": "Electrical: monitor liquid crystal display panel",
+   "parent_id": "electrical.4",
+   "reference_mass_kg": 0.9,
+   "primary_partition_member": false,
+   "material_class": "glass"
+  },
+  {
+   "node_id": "electrical.4.4",
+   "name": "Electrical: polycarbonate monitor housing",
+   "parent_id": "electrical.4",
+   "reference_mass_kg": 1.8,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "electrical.5",
+   "name": "Electrical: lamp units",
+   "parent_id": "electrical",
+   "reference_mass_kg": 6.0,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "electrical.5.1",
+   "name": "Electrical: polycarbonate lamp lenses",
+   "parent_id": "electrical.5",
+   "reference_mass_kg": 2.1,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "electrical.5.2",
+   "name": "Electrical: polypropylene lamp housings",
+   "parent_id": "electrical.5",
+   "reference_mass_kg": 2.4,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "electrical.5.3",
+   "name": "Electrical: LED light source boards",
+   "parent_id": "electrical.5",
+   "reference_mass_kg": 0.9,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "electrical.5.3.1",
+   "name": "Electrical: LED light source boards: aluminium-core printed circuit board",
+   "parent_id": "electrical.5.3",
+   "reference_mass_kg": 0.495,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.5.3.2",
+   "name": "Electrical: LED light source boards: light emitting diodes",
+   "parent_id": "electrical.5.3",
+   "reference_mass_kg": 0.135,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.5.3.3",
+   "name": "Electrical: LED light source boards: passive components (capacitors, resistors, inductors)",
+   "parent_id": "electrical.5.3",
+   "reference_mass_kg": 0.135,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.5.3.4",
+   "name": "Electrical: LED light source boards: connectors and sockets",
+   "parent_id": "electrical.5.3",
+   "reference_mass_kg": 0.09,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.5.3.5",
+   "name": "Electrical: LED light source boards: solder",
+   "parent_id": "electrical.5.3",
+   "reference_mass_kg": 0.045,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "electrical.5.4",
+   "name": "Electrical: aluminium reflectors and heat sinks",
+   "parent_id": "electrical.5",
+   "reference_mass_kg": 0.6,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "fluids_and_paint",
+   "name": "Fluids and paint",
+   "parent_id": "product",
+   "reference_mass_kg": 145.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "fluids_and_paint.1",
+   "name": "Fluids and paint: engine oil and coolant",
+   "parent_id": "fluids_and_paint",
+   "reference_mass_kg": 55.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "fluids_and_paint.2",
+   "name": "Fluids and paint: paint",
+   "parent_id": "fluids_and_paint",
+   "reference_mass_kg": 90.0,
+   "material_class": null,
+   "primary_partition_member": false
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Undercarriage: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3030.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 202.0,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 404.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Undercarriage: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 4550.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 3900.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 104.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Upper frame: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1380.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 92.0,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 184.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Upper frame: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1470.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 1260.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 33.6,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Counterweight: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 12600.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 21000.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 336.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Working equipment: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 2250.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 150.0,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 300.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1185.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 1975.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 31.6,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Hydraulic system: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1170.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 1950.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 31.2,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Hydraulic system: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 714.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 47.6,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 95.2,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Swing and travel drives: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 606.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 40.4,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 80.8,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cab: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 198.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 13.2,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 26.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 315.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 270.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 7.2,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 240.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 6.4,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 12.8,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 156.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 10.4,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 20.8,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 360.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 540.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 14.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 112.5,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 6.0,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 57.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 4.56,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 6527.7,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 10879.7,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 217.59,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Wooden crate",
+     "amount": 130.56,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene foam cushioning",
+     "amount": 54.4,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 21.76,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 10.88,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 10879.5,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 197789.4,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 10988.3,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 10 years",
+   "flows": [
+    {
+     "name": "Diesel fuel",
+     "amount": 175000,
+     "unit": "kg"
+    },
+    {
+     "name": "Hydraulic and engine oil changes",
+     "amount": 3200,
+     "unit": "kg"
+    },
+    {
+     "name": "Filters over the life",
+     "amount": 300,
+     "unit": "kg"
+    },
+    {
+     "name": "Replacement track shoes and bucket teeth",
+     "amount": 5500,
+     "unit": "kg"
+    },
+    {
+     "name": "Urea solution",
+     "amount": 6000,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 4351.8,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 1305.54,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 20902.0
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 195.84,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics, rubber and foam",
+   "flows": [
+    {
+     "name": "Waste plastics and rubber to incineration",
+     "amount": 261.0,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Undercarriage: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Undercarriage: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Upper frame: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Upper frame: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Counterweight: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Working equipment: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Engine: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Hydraulic system: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Hydraulic system: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Swing and travel drives: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Cab: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Small parts: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Small parts: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Use of the product over 10 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Incineration of plastics, rubber and foam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Coke for melting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Diesel fuel",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Filters over the life",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Hydraulic and engine oil changes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Polyethylene foam cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Replacement track shoes and bucket teeth",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Urea solution",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_54",
+   "name": "Waste plastics and rubber to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_55",
+   "name": "Wooden crate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_56",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 164.55,
+  "battery_cells": 90.0,
+  "copper": 57.0,
+  "glass": 70.9,
+  "pcb": 5.21,
+  "plastic": 261.34,
+  "steel": 20685.0
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 21759.0,
+  "members": [
+   "undercarriage",
+   "upper_frame",
+   "counterweight",
+   "working_equipment",
+   "engine",
+   "hydraulic_system",
+   "swing_and_travel_drives",
+   "cab",
+   "cooling_and_fuel",
+   "electrical",
+   "fluids_and_paint"
+  ],
+  "members_with_mass": 11,
+  "sum_kg": 21759.0,
+  "closes": true
+ }
+}

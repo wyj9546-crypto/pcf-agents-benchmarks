@@ -1,0 +1,342 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-BRK01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Fired clay facing bricks",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Fired clay brick",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "materials",
+   "name": "Clay extraction in the pit",
+   "flows": [
+    {
+     "name": "Clay",
+     "amount": 1150,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Diesel for excavators",
+     "amount": 20,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Clay preparation and grinding",
+   "flows": [
+    {
+     "name": "Sand",
+     "amount": 80,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sawdust pore former",
+     "amount": 20,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Mixing water",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Extrusion and cutting",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drying",
+   "flows": [
+    {
+     "name": "Natural gas for the dryer",
+     "amount": 500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Water vapour",
+     "amount": 220,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Firing in the tunnel kiln",
+   "flows": [
+    {
+     "name": "Natural gas for the kiln",
+     "amount": 1500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from gas combustion",
+     "amount": 110,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "CO2 from carbonates in the clay",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Hydrogen fluoride",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Sulfur dioxide",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Sorting and packing on pallets",
+   "flows": [
+    {
+     "name": "Wooden pallets",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Polyethylene shrink hoods",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Rejected bricks (crushed)",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Transport to the building site",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 100,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Clay",
+   "amount": 1150,
+   "unit": "kg"
+  },
+  {
+   "name": "Natural gas for the kiln",
+   "amount": 1500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 60,
+   "unit": "kWh"
+  },
+  {
+   "name": "CO2 from gas combustion",
+   "amount": 110,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Clay extraction in the pit",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Clay preparation and grinding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Extrusion and cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Drying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Firing in the tunnel kiln",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Sorting and packing on pallets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Transport to the building site",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "CO2 from carbonates in the clay",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "CO2 from gas combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Clay",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Diesel for excavators",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Hydrogen fluoride",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Mixing water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Natural gas for the dryer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Natural gas for the kiln",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Polyethylene shrink hoods",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Rejected bricks (crushed)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Sand",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Sawdust pore former",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Sulfur dioxide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Water vapour",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1"
+  ],
+  "members_with_mass": 1,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

@@ -1,0 +1,387 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-STL01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Steel reinforcing bar from an electric arc furnace",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Carbon steel reinforcing bar",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Collection and transport of steel scrap",
+   "flows": [
+    {
+     "name": "Steel scrap",
+     "amount": 1100,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Scrap sorting and charging",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Diesel for scrap handling",
+     "amount": 30,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Melting in the electric arc furnace",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 420,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas",
+     "amount": 300,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Oxygen",
+     "amount": 35,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Graphite electrodes",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Lime",
+     "amount": 45,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Injection carbon",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from the furnace",
+     "amount": 70,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Furnace dust",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Slag",
+     "amount": 120,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Ladle refining",
+   "flows": [
+    {
+     "name": "Ferroalloys",
+     "amount": 10,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Argon",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Continuous casting of billets",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling water make-up",
+     "amount": 1500,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Billet reheating furnace",
+   "flows": [
+    {
+     "name": "Natural gas",
+     "amount": 1200,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from gas combustion",
+     "amount": 67,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Hot rolling and quenching",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 90,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Mill scale",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Cutting, bundling and dispatch",
+   "flows": [
+    {
+     "name": "Steel strapping",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Steel scrap",
+   "amount": 1100,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 563,
+   "unit": "kWh"
+  },
+  {
+   "name": "Natural gas",
+   "amount": 1500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Lime",
+   "amount": 45,
+   "unit": "kg"
+  },
+  {
+   "name": "Slag",
+   "amount": 120,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Collection and transport of steel scrap",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Scrap sorting and charging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Melting in the electric arc furnace",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Ladle refining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Continuous casting of billets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Billet reheating furnace",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Hot rolling and quenching",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Cutting, bundling and dispatch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Argon",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "CO2 from gas combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "CO2 from the furnace",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Cooling water make-up",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Diesel for scrap handling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Ferroalloys",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Furnace dust",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Graphite electrodes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Injection carbon",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Lime",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Mill scale",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Natural gas",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Oxygen",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Slag",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Steel scrap",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Steel strapping",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1"
+  ],
+  "members_with_mass": 1,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

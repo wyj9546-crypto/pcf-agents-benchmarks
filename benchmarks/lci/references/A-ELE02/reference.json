@@ -1,0 +1,466 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-ELE02",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Monocrystalline silicon PV module, 400 W",
+   "parent_id": null,
+   "reference_mass_kg": 19.78,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "laminate",
+   "name": "Laminate",
+   "parent_id": "product",
+   "reference_mass_kg": 16.34,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "laminate.1",
+   "name": "Laminate: tempered solar glass",
+   "parent_id": "laminate",
+   "reference_mass_kg": 14.2,
+   "material_class": "glass",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "laminate.2",
+   "name": "Laminate: EVA encapsulant films",
+   "parent_id": "laminate",
+   "reference_mass_kg": 0.95,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "extrusion",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "laminate.3",
+   "name": "Laminate: PET backsheet film",
+   "parent_id": "laminate",
+   "reference_mass_kg": 0.45,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "film extrusion, coating and die-cutting",
+   "process_kwh_per_kg": 1.2
+  },
+  {
+   "node_id": "laminate.4",
+   "name": "Laminate: silicon solar cells",
+   "parent_id": "laminate",
+   "reference_mass_kg": 0.62,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "laminate.5",
+   "name": "Laminate: tinned copper ribbons",
+   "parent_id": "laminate",
+   "reference_mass_kg": 0.12,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "frame",
+   "name": "Frame",
+   "parent_id": "product",
+   "reference_mass_kg": 2.9,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "frame.1",
+   "name": "Frame: anodised aluminium frame profiles",
+   "parent_id": "frame",
+   "reference_mass_kg": 2.6,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "frame.2",
+   "name": "Frame: aluminium corner keys",
+   "parent_id": "frame",
+   "reference_mass_kg": 0.05,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "frame.3",
+   "name": "Frame: silicone sealant",
+   "parent_id": "frame",
+   "reference_mass_kg": 0.25,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "junction_box",
+   "name": "Junction box",
+   "parent_id": "product",
+   "reference_mass_kg": 0.54,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "junction_box.1",
+   "name": "Junction box: PPO plastic junction box housing",
+   "parent_id": "junction_box",
+   "reference_mass_kg": 0.12,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "junction_box.2",
+   "name": "Junction box: bypass diodes",
+   "parent_id": "junction_box",
+   "reference_mass_kg": 0.02,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "junction_box.3",
+   "name": "Junction box: potting compound",
+   "parent_id": "junction_box",
+   "reference_mass_kg": 0.05,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "junction_box.4",
+   "name": "Junction box: solar cables with connectors",
+   "parent_id": "junction_box",
+   "reference_mass_kg": 0.35,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Laminate: extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.425,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.076,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Laminate: film extrusion, coating and die-cutting",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.54,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.036,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Frame: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3.975,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.106,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.212,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Junction box: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.35,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.12,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.36,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.0048,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0096,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.18,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0096,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 5.93,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 10.09,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.198,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.653,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.272,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.109,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.054,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 9.89,
+     "unit": "tkm"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Laminate: extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Laminate: film extrusion, coating and die-cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Frame: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Junction box: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 2.65,
+  "copper": 0.47,
+  "glass": 14.2,
+  "pcb": 0.02,
+  "plastic": 1.52
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 19.78,
+  "members": [
+   "laminate",
+   "frame",
+   "junction_box"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 19.78,
+  "closes": true
+ }
+}

@@ -1,0 +1,1254 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "B-LTV01",
+ "source_type": "public_dataset",
+ "source_family": "Babbitt et al. 2020 laboratory teardown",
+ "source_citation": "Babbitt, Madaka, Althaf, Kasulaitis, Ryen (2020) Scientific Data 7:251; figshare 10.6084/m9.figshare.11306792 v4",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Samsung 40\" LN40B500P3F (2009)",
+   "parent_id": null,
+   "reference_mass_kg": 14.406,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 13,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "brackets",
+   "name": "Brackets",
+   "parent_id": "product",
+   "reference_mass_kg": 0.9226,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 4,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "brackets.steel.steel_sheet_parts_and_screws",
+   "name": "Brackets: steel sheet parts and screws",
+   "parent_id": "brackets",
+   "reference_mass_kg": 0.7576,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 4,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "brackets.plastic.housing_parts_abs_pc_plastic",
+   "name": "Brackets: housing parts (ABS/PC plastic)",
+   "parent_id": "brackets",
+   "reference_mass_kg": 0.165,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 4,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "case",
+   "name": "Case (housing parts (ABS/PC plastic))",
+   "parent_id": "product",
+   "reference_mass_kg": 3.65,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 5,
+    "column": "Total mass (g)"
+   },
+   "material_class": "plastic",
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "display",
+   "name": "Display",
+   "parent_id": "product",
+   "reference_mass_kg": 3.2077,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "display.plastic.light_guide_plate_pmma",
+   "name": "Display: light guide plate (PMMA)",
+   "parent_id": "display",
+   "reference_mass_kg": 0.52425,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "display.plastic.front_bezel_and_rear_cover_abs_pc_plasti",
+   "name": "Display: front bezel and rear cover (ABS/PC plastic)",
+   "parent_id": "display",
+   "reference_mass_kg": 0.3495,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "display.plastic.optical_films_diffuser_prism_and_reflect",
+   "name": "Display: optical films: diffuser, prism and reflector (PET)",
+   "parent_id": "display",
+   "reference_mass_kg": 0.19805,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "film extrusion, coating and die-cutting",
+   "process_kwh_per_kg": 1.2,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "display.plastic.polarizer_films",
+   "name": "Display: polarizer films",
+   "parent_id": "display",
+   "reference_mass_kg": 0.0932,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "film extrusion, coating and die-cutting",
+   "process_kwh_per_kg": 1.2,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "display.board",
+   "name": "Display: main circuit board assembly",
+   "parent_id": "display",
+   "reference_mass_kg": 0.0961,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.bare_printed_circuit_board",
+   "name": "Display: bare printed circuit board",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.04036,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.integrated_circuit_packages_chips",
+   "name": "Display: integrated circuit packages (chips)",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.00961,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Display: passive components (capacitors, resistors, inductors)",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.01538,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.connectors_and_sockets",
+   "name": "Display: connectors and sockets",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.02114,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.solder",
+   "name": "Display: solder",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.00288,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Display: board-mounted steel shields",
+   "parent_id": "display.board",
+   "reference_mass_kg": 0.00673,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "display.flat_panel_glass.lcd_cell_glass_substrates_with_liquid_cr",
+   "name": "Display: LCD cell glass substrates with liquid crystal",
+   "parent_id": "display",
+   "reference_mass_kg": 1.78,
+   "material_class": "glass",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Flat panel glass"
+   }
+  },
+  {
+   "node_id": "display.others.backlight_lamps_ccfl_tubes_or_led_strip",
+   "name": "Display: backlight lamps (CCFL tubes)",
+   "parent_id": "display",
+   "reference_mass_kg": 0.1666,
+   "material_class": null,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 6,
+    "column": "Others"
+   }
+  },
+  {
+   "node_id": "inner_frame",
+   "name": "Inner frame (steel sheet parts and screws)",
+   "parent_id": "product",
+   "reference_mass_kg": 5.0,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 7,
+    "column": "Total mass (g)"
+   },
+   "material_class": "steel",
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "motherboard",
+   "name": "Motherboard",
+   "parent_id": "product",
+   "reference_mass_kg": 0.85,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "motherboard.board",
+   "name": "Motherboard: main circuit board assembly",
+   "parent_id": "motherboard",
+   "reference_mass_kg": 0.85,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.bare_printed_circuit_board",
+   "name": "Motherboard: bare printed circuit board",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.357,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.integrated_circuit_packages_chips",
+   "name": "Motherboard: integrated circuit packages (chips)",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.085,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Motherboard: passive components (capacitors, resistors, inductors)",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.136,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.connectors_and_sockets",
+   "name": "Motherboard: connectors and sockets",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.187,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.solder",
+   "name": "Motherboard: solder",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.0255,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "motherboard.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Motherboard: board-mounted steel shields",
+   "parent_id": "motherboard.board",
+   "reference_mass_kg": 0.0595,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "outer_frame",
+   "name": "Outer frame (housing parts (ABS/PC plastic))",
+   "parent_id": "product",
+   "reference_mass_kg": 0.35,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 9,
+    "column": "Total mass (g)"
+   },
+   "material_class": "plastic",
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "speakers",
+   "name": "Speakers",
+   "parent_id": "product",
+   "reference_mass_kg": 0.3705,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "speakers.steel.steel_frame_and_yoke",
+   "name": "Speakers: steel frame and yoke",
+   "parent_id": "speakers",
+   "reference_mass_kg": 0.0787,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "speakers.plastic.plastic_enclosure",
+   "name": "Speakers: plastic enclosure",
+   "parent_id": "speakers",
+   "reference_mass_kg": 0.1702,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "speakers.board",
+   "name": "Speakers: main circuit board assembly",
+   "parent_id": "speakers",
+   "reference_mass_kg": 0.1216,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.bare_printed_circuit_board",
+   "name": "Speakers: bare printed circuit board",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.05107,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.integrated_circuit_packages_chips",
+   "name": "Speakers: integrated circuit packages (chips)",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.01216,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Speakers: passive components (capacitors, resistors, inductors)",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.01946,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.connectors_and_sockets",
+   "name": "Speakers: connectors and sockets",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.02675,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.solder",
+   "name": "Speakers: solder",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.00365,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "speakers.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Speakers: board-mounted steel shields",
+   "parent_id": "speakers.board",
+   "reference_mass_kg": 0.00851,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 10,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "other_components",
+   "name": "Other components (screws and tape): steel screws",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0552,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "LCD TV",
+    "row": 11,
+    "column": "Total mass (g)"
+   },
+   "material_class": "steel",
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Brackets: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.455,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0303,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0606,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brackets: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.247,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0132,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Case (housing parts (ABS/PC plastic)): injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 5.475,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.292,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Display: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.311,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0699,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Display: film extrusion, coating and die-cutting",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.349,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0233,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Display: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.481,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0029,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0077,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Inner frame (steel sheet parts and screws): sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.2,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Motherboard: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 4.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0255,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.068,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Outer frame (housing parts (ABS/PC plastic)): injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.525,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Speakers: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.255,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0136,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Speakers: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.608,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0036,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0097,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.08,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0054,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0107,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 4.32,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 7.4,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.144,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the device",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 1.639,
+     "unit": "kg"
+    },
+    {
+     "name": "Moulded pulp cushioning",
+     "amount": 0.894,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene bags and film",
+     "amount": 0.119,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and leaflets",
+     "amount": 0.328,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 7.2,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 191.2,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution within the United States to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 26.08,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the device over 8 years",
+   "flows": [
+    {
+     "name": "Electricity from the US grid in use",
+     "amount": 1200,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded device",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 2.88,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Manual dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 0.864,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 5.889
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "flows": [
+    {
+     "name": "Circuit boards sent to smelting",
+     "amount": 1.068,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics",
+   "flows": [
+    {
+     "name": "Waste plastics to incineration",
+     "amount": 5.5,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste paper and cardboard",
+     "amount": 2.682,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Disposal of display glass and residues",
+   "flows": [
+    {
+     "name": "Glass and residues to landfill",
+     "amount": 1.78,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Brackets: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Brackets: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Case (housing parts (ABS/PC plastic)): injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Display: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Display: film extrusion, coating and die-cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Display: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Inner frame (steel sheet parts and screws): sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Motherboard: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Outer frame (housing parts (ABS/PC plastic)): injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Speakers: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Speakers: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Packaging of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Distribution within the United States to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Use of the device over 8 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Collection and transport of the discarded device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Manual dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Incineration of plastics",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Disposal of display glass and residues",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Circuit boards sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Electricity from the US grid in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Glass and residues to landfill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Moulded pulp cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Polyethylene bags and film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Printed manual and leaflets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Waste paper and cardboard",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Waste plastics to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "glass": 1.78,
+  "pcb": 1.0677,
+  "plastic": 5.5002,
+  "steel": 5.8889
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 14.406,
+  "members": [
+   "brackets",
+   "case",
+   "display",
+   "inner_frame",
+   "motherboard",
+   "outer_frame",
+   "speakers",
+   "other_components"
+  ],
+  "members_with_mass": 8,
+  "sum_kg": 14.406,
+  "closes": true
+ }
+}

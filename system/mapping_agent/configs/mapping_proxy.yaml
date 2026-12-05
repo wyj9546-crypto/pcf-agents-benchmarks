@@ -1,0 +1,40 @@
+config_version: mapping-proxy-b3-trim-v1
+K: 10
+softmax_tau: 0.1
+mad_c: 3.0
+min_for_trim: 5
+min_for_confidence: 3
+spread_flag_ratio: 3.0
+interval_quantiles: [0.10, 0.90]
+interval_lambda: 1.0
+time_decay_years: 10
+weights:
+  electricity: [0.20, 0.10, 0.05, 0.50, 0.15]
+  fuels_heat: [0.30, 0.35, 0.05, 0.20, 0.10]
+  materials: [0.35, 0.30, 0.10, 0.15, 0.10]
+  electricity_intensive: [0.30, 0.25, 0.10, 0.25, 0.10]
+  transport: [0.25, 0.45, 0.05, 0.15, 0.10]
+geo_scores:
+  exact: 1.0
+  parent: 0.8
+  RoW: 0.6
+  GLO: 0.5
+  same_continent: 0.4
+  other: 0.2
+# Match the configured ISIC and text rules for each material group.
+electricity_intensive_materials:
+  - name: electrolytic_aluminium
+    isic4: ['2420']
+    keywords: ['aluminium electrolysis', 'aluminum electrolysis', 'electrolytic aluminium', 'primary aluminium', 'primary aluminum', 'aluminium production, primary', 'aluminum production, primary', '电解铝', '原铝']
+  - name: silicon_and_polysilicon
+    isic4_prefixes: ['20', '24']
+    reference_product_prefix: 'silicon, '
+  - name: chlor_alkali_products
+    isic4: ['2011']
+    keywords: ['chlor-alkali', 'chlor alkali', 'chlorine', 'sodium hydroxide', 'caustic soda', '氯碱', '烧碱', '氢氧化钠', '氯气']
+  - name: electric_arc_furnace_steel
+    isic4: ['2410']
+    keywords: ['electric arc furnace', 'electric steel', 'electric furnace', '电弧炉', '电炉钢']
+  - name: electrolytic_copper_and_zinc
+    isic4: ['2420']
+    keywords: ['electrolytic copper', 'copper electrolysis', 'copper electrorefining', 'electrolytic zinc', 'zinc electrowinning', 'zinc electrolysis', '电解铜', '电解锌']

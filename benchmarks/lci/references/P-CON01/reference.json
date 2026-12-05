@@ -1,0 +1,309 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-CON01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Ready-mixed concrete C30/37",
+   "parent_id": null,
+   "reference_mass_kg": 2378,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Portland cement",
+   "parent_id": "product",
+   "reference_mass_kg": 320,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Sand",
+   "parent_id": "product",
+   "reference_mass_kg": 780,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Gravel",
+   "parent_id": "product",
+   "reference_mass_kg": 1050,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Mixing water",
+   "parent_id": "product",
+   "reference_mass_kg": 175,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c5",
+   "name": "Fly ash",
+   "parent_id": "product",
+   "reference_mass_kg": 50,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c6",
+   "name": "Plasticiser admixture",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Delivery of cement, aggregates and admixtures to the batching plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 90,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage and handling of aggregates",
+   "flows": [
+    {
+     "name": "Diesel for the wheel loader",
+     "amount": 12,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Weighing and batching",
+   "flows": [
+    {
+     "name": "Portland cement",
+     "amount": 320,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sand",
+     "amount": 780,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Gravel",
+     "amount": 1050,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Fly ash",
+     "amount": 50,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Plasticiser admixture",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Mixing water",
+     "amount": 175,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Mixing in the plant mixer",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Delivery by truck mixer",
+   "flows": [
+    {
+     "name": "Diesel for the truck mixer",
+     "amount": 60,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Washing out of mixer and trucks",
+   "flows": [
+    {
+     "name": "Wash water",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wash water to the recycling basin",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Returned concrete and sludge",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Portland cement",
+   "amount": 320,
+   "unit": "kg"
+  },
+  {
+   "name": "Gravel",
+   "amount": 1050,
+   "unit": "kg"
+  },
+  {
+   "name": "Sand",
+   "amount": 780,
+   "unit": "kg"
+  },
+  {
+   "name": "Diesel for the truck mixer",
+   "amount": 60,
+   "unit": "MJ"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Delivery of cement, aggregates and admixtures to the batching plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Storage and handling of aggregates",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Weighing and batching",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Mixing in the plant mixer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Delivery by truck mixer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Washing out of mixer and trucks",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Diesel for the truck mixer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Diesel for the wheel loader",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Fly ash",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Gravel",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Mixing water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Plasticiser admixture",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Portland cement",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Returned concrete and sludge",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Sand",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Wash water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Wash water to the recycling basin",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 2378,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6"
+  ],
+  "members_with_mass": 6,
+  "sum_kg": 2378,
+  "closes": true
+ }
+}

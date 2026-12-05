@@ -1,0 +1,373 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-CEM01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Portland cement CEM I 42.5, bulk",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Portland cement clinker",
+   "parent_id": "product",
+   "reference_mass_kg": 950,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Gypsum (set regulator)",
+   "parent_id": "product",
+   "reference_mass_kg": 50,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "materials",
+   "name": "Quarrying of limestone and clay",
+   "flows": [
+    {
+     "name": "Limestone",
+     "amount": 1180,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Clay",
+     "amount": 230,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Diesel for quarry machines",
+     "amount": 15,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Explosives",
+     "amount": 0.15,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of raw materials and fuels to the plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 30,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Crushing and pre-homogenisation of raw materials",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Raw meal grinding and blending",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Iron ore corrective",
+     "amount": 20,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Preheating, calcination and clinker burning in the rotary kiln",
+   "flows": [
+    {
+     "name": "Hard coal",
+     "amount": 3000,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Alternative fuels (waste-derived)",
+     "amount": 500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from limestone calcination",
+     "amount": 500,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "CO2 from fuel combustion",
+     "amount": 310,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Nitrogen oxides",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Sulfur dioxide",
+     "amount": 0.4,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Dust (particulates)",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Clinker cooling",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 6,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cement grinding with gypsum",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 40,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Gypsum",
+     "amount": 50,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Grinding aid",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage and bulk loading",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 2,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling and process water",
+     "amount": 200,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Limestone",
+   "amount": 1180,
+   "unit": "kg"
+  },
+  {
+   "name": "Hard coal",
+   "amount": 3000,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 101,
+   "unit": "kWh"
+  },
+  {
+   "name": "CO2 from limestone calcination",
+   "amount": 500,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Quarrying of limestone and clay",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Transport of raw materials and fuels to the plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Crushing and pre-homogenisation of raw materials",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Raw meal grinding and blending",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Preheating, calcination and clinker burning in the rotary kiln",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Clinker cooling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Cement grinding with gypsum",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Storage and bulk loading",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Alternative fuels (waste-derived)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "CO2 from fuel combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "CO2 from limestone calcination",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Clay",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Cooling and process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Diesel for quarry machines",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Dust (particulates)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Explosives",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Grinding aid",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Gypsum",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Hard coal",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Iron ore corrective",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Limestone",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Nitrogen oxides",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Sulfur dioxide",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1",
+   "c2"
+  ],
+  "members_with_mass": 2,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

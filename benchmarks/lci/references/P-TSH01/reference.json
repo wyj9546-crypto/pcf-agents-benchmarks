@@ -1,0 +1,464 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-TSH01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Cotton T-shirt, 150 g",
+   "parent_id": null,
+   "reference_mass_kg": 167,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Dyed cotton knitted fabric",
+   "parent_id": "product",
+   "reference_mass_kg": 145,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Polyester sewing thread",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Care and brand labels",
+   "parent_id": "product",
+   "reference_mass_kg": 2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Polyethylene bags",
+   "parent_id": "product",
+   "reference_mass_kg": 5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c5",
+   "name": "Cardboard cartons",
+   "parent_id": "product",
+   "reference_mass_kg": 12,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Shipping of cotton lint to the spinning mill",
+   "flows": [
+    {
+     "name": "Cotton lint",
+     "amount": 185,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sea freight",
+     "amount": 1800,
+     "unit": "tkm",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 50,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Spinning: opening, carding, combing and ring spinning",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 600,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cotton waste and noils",
+     "amount": 25,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Knitting",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 80,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Knitting oil",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Scouring, bleaching and reactive dyeing",
+   "flows": [
+    {
+     "name": "Process water",
+     "amount": 15000,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Reactive dyes",
+     "amount": 4.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Salt",
+     "amount": 90,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Soda ash",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Hydrogen peroxide",
+     "amount": 8,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Steam from natural gas",
+     "amount": 3000,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 150,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 14000,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Finishing and stenter drying",
+   "flows": [
+    {
+     "name": "Softener",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas for the stenter",
+     "amount": 800,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 80,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cutting",
+   "flows": [
+    {
+     "name": "Fabric offcuts",
+     "amount": 22,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sewing and labelling",
+   "flows": [
+    {
+     "name": "Polyester sewing thread",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Labels",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Ironing, folding and packing",
+   "flows": [
+    {
+     "name": "Steam from natural gas",
+     "amount": 150,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Polyethylene bags",
+     "amount": 5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cardboard cartons",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Shipping to the retailer",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 1500,
+     "unit": "tkm",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 100,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Cotton lint",
+   "amount": 185,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 975,
+   "unit": "kWh"
+  },
+  {
+   "name": "Process water",
+   "amount": 15000,
+   "unit": "kg"
+  },
+  {
+   "name": "Steam from natural gas",
+   "amount": 3150,
+   "unit": "MJ"
+  },
+  {
+   "name": "Wastewater to treatment",
+   "amount": 14000,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Shipping of cotton lint to the spinning mill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Spinning: opening, carding, combing and ring spinning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Knitting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Scouring, bleaching and reactive dyeing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Finishing and stenter drying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Sewing and labelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Ironing, folding and packing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Shipping to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Cardboard cartons",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Cotton lint",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Cotton waste and noils",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Fabric offcuts",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Hydrogen peroxide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Knitting oil",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Natural gas for the stenter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Polyester sewing thread",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Polyethylene bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Reactive dyes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Salt",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Soda ash",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Softener",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Steam from natural gas",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Wastewater to treatment",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 167,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5"
+  ],
+  "members_with_mass": 5,
+  "sum_kg": 167,
+  "closes": true
+ }
+}

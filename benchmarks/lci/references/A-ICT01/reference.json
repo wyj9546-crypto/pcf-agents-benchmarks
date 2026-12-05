@@ -1,0 +1,1347 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-ICT01",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Rack server, 2U, two processors",
+   "parent_id": null,
+   "reference_mass_kg": 23.023,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "chassis",
+   "name": "Chassis",
+   "parent_id": "product",
+   "reference_mass_kg": 11.9,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "chassis.1",
+   "name": "Chassis: steel chassis and cover",
+   "parent_id": "chassis",
+   "reference_mass_kg": 9.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "chassis.2",
+   "name": "Chassis: steel slide rails",
+   "parent_id": "chassis",
+   "reference_mass_kg": 2.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "chassis.3",
+   "name": "Chassis: plastic air shrouds",
+   "parent_id": "chassis",
+   "reference_mass_kg": 0.4,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "mainboard",
+   "name": "Mainboard",
+   "parent_id": "product",
+   "reference_mass_kg": 2.77,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "mainboard.1",
+   "name": "Mainboard: mainboard",
+   "parent_id": "mainboard",
+   "reference_mass_kg": 1.4,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "mainboard.1.1",
+   "name": "Mainboard: mainboard: bare printed circuit board",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.588,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.1.2",
+   "name": "Mainboard: mainboard: integrated circuit packages (chips)",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.14,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.1.3",
+   "name": "Mainboard: mainboard: passive components (capacitors, resistors, inductors)",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.224,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.1.4",
+   "name": "Mainboard: mainboard: connectors and sockets",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.308,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.1.5",
+   "name": "Mainboard: mainboard: solder",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.042,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.1.6",
+   "name": "Mainboard: mainboard: board-mounted steel shields",
+   "parent_id": "mainboard.1",
+   "reference_mass_kg": 0.098,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.2",
+   "name": "Mainboard: processor packages",
+   "parent_id": "mainboard",
+   "reference_mass_kg": 0.12,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.3",
+   "name": "Mainboard: aluminium heat sinks with copper base",
+   "parent_id": "mainboard",
+   "reference_mass_kg": 0.9,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "mainboard.4",
+   "name": "Mainboard: memory modules",
+   "parent_id": "mainboard",
+   "reference_mass_kg": 0.35,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "mainboard.4.1",
+   "name": "Mainboard: memory modules: bare printed circuit board",
+   "parent_id": "mainboard.4",
+   "reference_mass_kg": 0.105,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "mainboard.4.2",
+   "name": "Mainboard: memory modules: memory chip packages",
+   "parent_id": "mainboard.4",
+   "reference_mass_kg": 0.1925,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "mainboard.4.3",
+   "name": "Mainboard: memory modules: passive components (capacitors, resistors, inductors)",
+   "parent_id": "mainboard.4",
+   "reference_mass_kg": 0.0245,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "mainboard.4.4",
+   "name": "Mainboard: memory modules: solder",
+   "parent_id": "mainboard.4",
+   "reference_mass_kg": 0.0105,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "mainboard.4.5",
+   "name": "Mainboard: memory modules: aluminium heat spreaders",
+   "parent_id": "mainboard.4",
+   "reference_mass_kg": 0.0175,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "storage",
+   "name": "Storage",
+   "parent_id": "product",
+   "reference_mass_kg": 1.95,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "storage.1",
+   "name": "Storage: solid-state drives",
+   "parent_id": "storage",
+   "reference_mass_kg": 0.75,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.1.1",
+   "name": "Storage: solid-state drives: aluminium enclosures",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.3375,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "storage.1.2",
+   "name": "Storage: solid-state drives: bare printed circuit board",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.135,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "storage.1.3",
+   "name": "Storage: solid-state drives: flash memory and controller chip packages",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.165,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "storage.1.4",
+   "name": "Storage: solid-state drives: passive components (capacitors, resistors, inductors)",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.0525,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "storage.1.5",
+   "name": "Storage: solid-state drives: connectors and sockets",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.0375,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "storage.1.6",
+   "name": "Storage: solid-state drives: solder",
+   "parent_id": "storage.1",
+   "reference_mass_kg": 0.0225,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "storage.2",
+   "name": "Storage: steel drive carriers",
+   "parent_id": "storage",
+   "reference_mass_kg": 0.9,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "storage.3",
+   "name": "Storage: backplane board",
+   "parent_id": "storage",
+   "reference_mass_kg": 0.3,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "storage.3.1",
+   "name": "Storage: backplane board: bare printed circuit board",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.126,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.3.2",
+   "name": "Storage: backplane board: integrated circuit packages (chips)",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.03,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.3.3",
+   "name": "Storage: backplane board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.048,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.3.4",
+   "name": "Storage: backplane board: connectors and sockets",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.066,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.3.5",
+   "name": "Storage: backplane board: solder",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.009,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "storage.3.6",
+   "name": "Storage: backplane board: board-mounted steel shields",
+   "parent_id": "storage.3",
+   "reference_mass_kg": 0.021,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies",
+   "name": "Power supplies",
+   "parent_id": "product",
+   "reference_mass_kg": 3.4,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "power_supplies.1",
+   "name": "Power supplies: power supply boards",
+   "parent_id": "power_supplies",
+   "reference_mass_kg": 1.6,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "power_supplies.1.1",
+   "name": "Power supplies: power supply boards: bare printed circuit board",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.672,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.1.2",
+   "name": "Power supplies: power supply boards: integrated circuit packages (chips)",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.16,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.1.3",
+   "name": "Power supplies: power supply boards: passive components (capacitors, resistors, inductors)",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.256,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.1.4",
+   "name": "Power supplies: power supply boards: connectors and sockets",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.352,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.1.5",
+   "name": "Power supplies: power supply boards: solder",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.048,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.1.6",
+   "name": "Power supplies: power supply boards: board-mounted steel shields",
+   "parent_id": "power_supplies.1",
+   "reference_mass_kg": 0.112,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supplies.2",
+   "name": "Power supplies: steel power supply housings",
+   "parent_id": "power_supplies",
+   "reference_mass_kg": 1.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "power_supplies.3",
+   "name": "Power supplies: plastic power supply fans",
+   "parent_id": "power_supplies",
+   "reference_mass_kg": 0.2,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "power_supplies.4",
+   "name": "Power supplies: transformer and inductor copper windings",
+   "parent_id": "power_supplies",
+   "reference_mass_kg": 0.6,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "cooling",
+   "name": "Cooling",
+   "parent_id": "product",
+   "reference_mass_kg": 1.7,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cooling.1",
+   "name": "Cooling: PBT system fans",
+   "parent_id": "cooling",
+   "reference_mass_kg": 1.3,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "cooling.2",
+   "name": "Cooling: steel fan cage",
+   "parent_id": "cooling",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "expansion_and_network",
+   "name": "Expansion and network",
+   "parent_id": "product",
+   "reference_mass_kg": 0.75,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "expansion_and_network.1",
+   "name": "Expansion and network: storage controller and network cards",
+   "parent_id": "expansion_and_network",
+   "reference_mass_kg": 0.5,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.1.1",
+   "name": "Expansion and network: storage controller and network cards: bare printed circuit board",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.21,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.1.2",
+   "name": "Expansion and network: storage controller and network cards: integrated circuit packages (chips)",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.05,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.1.3",
+   "name": "Expansion and network: storage controller and network cards: passive components (capacitors, resistors, inductors)",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.08,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.1.4",
+   "name": "Expansion and network: storage controller and network cards: connectors and sockets",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.11,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.1.5",
+   "name": "Expansion and network: storage controller and network cards: solder",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.015,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.1.6",
+   "name": "Expansion and network: storage controller and network cards: board-mounted steel shields",
+   "parent_id": "expansion_and_network.1",
+   "reference_mass_kg": 0.035,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "expansion_and_network.2",
+   "name": "Expansion and network: riser boards",
+   "parent_id": "expansion_and_network",
+   "reference_mass_kg": 0.25,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "expansion_and_network.2.1",
+   "name": "Expansion and network: riser boards: bare printed circuit board",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.105,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.2.2",
+   "name": "Expansion and network: riser boards: integrated circuit packages (chips)",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.025,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.2.3",
+   "name": "Expansion and network: riser boards: passive components (capacitors, resistors, inductors)",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.04,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.2.4",
+   "name": "Expansion and network: riser boards: connectors and sockets",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.055,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.2.5",
+   "name": "Expansion and network: riser boards: solder",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.0075,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "expansion_and_network.2.6",
+   "name": "Expansion and network: riser boards: board-mounted steel shields",
+   "parent_id": "expansion_and_network.2",
+   "reference_mass_kg": 0.0175,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "cabling_and_small_parts",
+   "name": "Cabling and small parts",
+   "parent_id": "product",
+   "reference_mass_kg": 0.553,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cabling_and_small_parts.1",
+   "name": "Cabling and small parts: internal copper cables",
+   "parent_id": "cabling_and_small_parts",
+   "reference_mass_kg": 0.4,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "cabling_and_small_parts.2",
+   "name": "Cabling and small parts: steel screws",
+   "parent_id": "cabling_and_small_parts",
+   "reference_mass_kg": 0.15,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "cabling_and_small_parts.3",
+   "name": "Cabling and small parts: coin cell battery",
+   "parent_id": "cabling_and_small_parts",
+   "reference_mass_kg": 0.003,
+   "material_class": "battery_cells",
+   "primary_partition_member": false
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Chassis: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 6.9,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.46,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.92,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Chassis: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Mainboard: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 7.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.042,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.112,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Mainboard: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.35,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.036,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.072,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.54,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.036,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.072,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.5,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.009,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.024,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supplies: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 8.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.048,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.128,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supplies: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.04,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.08,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supplies: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 1.8,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.024,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.048,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cooling: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.95,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.104,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cooling: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.24,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Expansion and network: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0075,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.02,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cabling and small parts: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.4,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.3,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.016,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.09,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.006,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.012,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 6.91,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 11.71,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.23,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.751,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.313,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.125,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.063,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 11.51,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 218.5,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 12.14,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 4 years",
+   "flows": [
+    {
+     "name": "Electricity in use",
+     "amount": 7040,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 4.6,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 1.381,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 15.85
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 1.126,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "flows": [
+    {
+     "name": "Electronics sent to smelting",
+     "amount": 5.27,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics, rubber and foam",
+   "flows": [
+    {
+     "name": "Waste plastics and rubber to incineration",
+     "amount": 1.9,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Chassis: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Chassis: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Mainboard: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Mainboard: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Storage: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Storage: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Power supplies: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Power supplies: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Power supplies: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Cooling: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Cooling: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Expansion and network: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Cabling and small parts: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Use of the product over 4 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Incineration of plastics, rubber and foam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Electricity in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Electronics sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Waste plastics and rubber to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 1.255,
+  "battery_cells": 0.003,
+  "copper": 1.0,
+  "pcb": 4.915,
+  "plastic": 1.9,
+  "steel": 13.95
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 23.023,
+  "members": [
+   "chassis",
+   "mainboard",
+   "storage",
+   "power_supplies",
+   "cooling",
+   "expansion_and_network",
+   "cabling_and_small_parts"
+  ],
+  "members_with_mass": 7,
+  "sum_kg": 23.023,
+  "closes": true
+ }
+}

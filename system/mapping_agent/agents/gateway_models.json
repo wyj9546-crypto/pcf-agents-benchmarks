@@ -1,0 +1,45 @@
+{
+ "currency": "USD",
+ "price_unit": "million_tokens",
+ "retrieved": "2026-11-18",
+ "source": "https://aihubmix.com/api/v1/models",
+ "models": {
+  "deepseek-v4-flash": {
+   "context_length": 1000000,
+   "max_output": 393216,
+   "pricing": {
+    "cache_read": 0.0284,
+    "input": 0.142,
+    "output": 0.284
+   }
+  },
+  "qwen3.8-flash": {
+   "context_length": 1000000,
+   "max_output": 131072,
+   "pricing": {
+    "cache_read": 0.014075,
+    "cache_write": 0.175937,
+    "input": 0.1126,
+    "output": 0.380025
+   }
+  },
+  "glm-5.3-flash": {
+   "context_length": 1048576,
+   "max_output": 131072,
+   "pricing": {
+    "cache_read": 0.032396,
+    "input": 0.11268,
+    "output": 0.39438
+   }
+  },
+  "gemini-3.1-flash-lite": {
+   "context_length": 1048576,
+   "max_output": 65536,
+   "pricing": {
+    "cache_read": 0.025,
+    "input": 0.25,
+    "output": 1.5
+   }
+  }
+ }
+}

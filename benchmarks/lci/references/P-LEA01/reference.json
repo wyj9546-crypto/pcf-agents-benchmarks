@@ -1,0 +1,538 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-LEA01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Chrome-tanned bovine upper leather",
+   "parent_id": null,
+   "reference_mass_kg": 100,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Finished leather",
+   "parent_id": "product",
+   "reference_mass_kg": 100,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c1.1",
+   "name": "Tanned hide substance (collagen)",
+   "parent_id": "c1",
+   "reference_mass_kg": 68,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.2",
+   "name": "Fatliquors and retanning agents",
+   "parent_id": "c1",
+   "reference_mass_kg": 14,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.3",
+   "name": "Bound chromium tanning agent",
+   "parent_id": "c1",
+   "reference_mass_kg": 4,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.4",
+   "name": "Finish coat and dyes",
+   "parent_id": "c1",
+   "reference_mass_kg": 4,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.5",
+   "name": "Moisture",
+   "parent_id": "c1",
+   "reference_mass_kg": 10,
+   "primary_partition_member": false
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of wet-salted hides to the tannery",
+   "flows": [
+    {
+     "name": "Wet-salted bovine hides",
+     "amount": 650,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 200,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Soaking, liming and unhairing",
+   "flows": [
+    {
+     "name": "Process water",
+     "amount": 4000,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Lime",
+     "amount": 20,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sodium sulfide",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Fleshing and splitting",
+   "flows": [
+    {
+     "name": "Fleshings",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Split (co-product)",
+     "amount": 80,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Deliming, bating and pickling",
+   "flows": [
+    {
+     "name": "Ammonium sulfate",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Protease bating enzymes",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Salt",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sulfuric acid",
+     "amount": 8,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Chrome tanning",
+   "flows": [
+    {
+     "name": "Basic chromium sulfate",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sammying and shaving",
+   "flows": [
+    {
+     "name": "Chrome shavings",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Retanning, dyeing and fatliquoring",
+   "flows": [
+    {
+     "name": "Synthetic retanning agents (syntans)",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Acid dyes",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Fatliquors",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Process water",
+     "amount": 1500,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Heat (steam)",
+     "amount": 1000,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drying, staking and milling",
+   "flows": [
+    {
+     "name": "Heat (steam)",
+     "amount": 2500,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 90,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Finishing: coating and embossing",
+   "flows": [
+    {
+     "name": "Acrylic and polyurethane finishes",
+     "amount": 8,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Butyl acetate solvent",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Volatile organic compounds",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 40,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Effluent treatment",
+   "flows": [
+    {
+     "name": "Wastewater to treatment",
+     "amount": 6500,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Tannery sludge",
+     "amount": 120,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Measuring, sorting and packing",
+   "flows": [
+    {
+     "name": "Packaging film",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Wet-salted bovine hides",
+   "amount": 650,
+   "unit": "kg"
+  },
+  {
+   "name": "Process water",
+   "amount": 5500,
+   "unit": "kg"
+  },
+  {
+   "name": "Basic chromium sulfate",
+   "amount": 40,
+   "unit": "kg"
+  },
+  {
+   "name": "Heat (steam)",
+   "amount": 3500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Wastewater to treatment",
+   "amount": 6500,
+   "unit": "kg"
+  },
+  {
+   "name": "Fleshings",
+   "amount": 150,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of wet-salted hides to the tannery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Soaking, liming and unhairing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Fleshing and splitting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Deliming, bating and pickling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Chrome tanning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Sammying and shaving",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Retanning, dyeing and fatliquoring",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Drying, staking and milling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Finishing: coating and embossing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Effluent treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Measuring, sorting and packing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Acid dyes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Acrylic and polyurethane finishes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Ammonium sulfate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Basic chromium sulfate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Butyl acetate solvent",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Chrome shavings",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Fatliquors",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Fleshings",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Heat (steam)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Lime",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Packaging film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Protease bating enzymes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Salt",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Sodium sulfide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Split (co-product)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Sulfuric acid",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Synthetic retanning agents (syntans)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Tannery sludge",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Volatile organic compounds",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Wastewater to treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Wet-salted bovine hides",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 100,
+  "members": [
+   "c1"
+  ],
+  "members_with_mass": 1,
+  "sum_kg": 100,
+  "closes": true
+ }
+}

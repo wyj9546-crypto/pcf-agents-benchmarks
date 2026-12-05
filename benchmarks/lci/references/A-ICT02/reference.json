@@ -1,0 +1,1110 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-ICT02",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Gigabit Ethernet switch, 48 ports, 1U",
+   "parent_id": null,
+   "reference_mass_kg": 4.4,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "chassis",
+   "name": "Chassis",
+   "parent_id": "product",
+   "reference_mass_kg": 2.4,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "chassis.1",
+   "name": "Chassis: steel chassis base",
+   "parent_id": "chassis",
+   "reference_mass_kg": 1.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "chassis.2",
+   "name": "Chassis: steel top cover",
+   "parent_id": "chassis",
+   "reference_mass_kg": 0.8,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "chassis.3",
+   "name": "Chassis: steel rack ears",
+   "parent_id": "chassis",
+   "reference_mass_kg": 0.1,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "main_board",
+   "name": "Main board",
+   "parent_id": "product",
+   "reference_mass_kg": 0.87,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "main_board.1",
+   "name": "Main board: switch main board",
+   "parent_id": "main_board",
+   "reference_mass_kg": 0.75,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "main_board.1.1",
+   "name": "Main board: switch main board: bare printed circuit board",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.315,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.1.2",
+   "name": "Main board: switch main board: integrated circuit packages (chips)",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.075,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.1.3",
+   "name": "Main board: switch main board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.12,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.1.4",
+   "name": "Main board: switch main board: connectors and sockets",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.165,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.1.5",
+   "name": "Main board: switch main board: solder",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.0225,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.1.6",
+   "name": "Main board: switch main board: board-mounted steel shields",
+   "parent_id": "main_board.1",
+   "reference_mass_kg": 0.0525,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "main_board.2",
+   "name": "Main board: aluminium heat sinks",
+   "parent_id": "main_board",
+   "reference_mass_kg": 0.12,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "port_interfaces",
+   "name": "Port interfaces",
+   "parent_id": "product",
+   "reference_mass_kg": 0.33,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "port_interfaces.1",
+   "name": "Port interfaces: port connector blocks",
+   "parent_id": "port_interfaces",
+   "reference_mass_kg": 0.25,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "port_interfaces.2",
+   "name": "Port interfaces: steel uplink cages",
+   "parent_id": "port_interfaces",
+   "reference_mass_kg": 0.06,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "port_interfaces.3",
+   "name": "Port interfaces: PC light pipes",
+   "parent_id": "port_interfaces",
+   "reference_mass_kg": 0.02,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "tube forming and brazing",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "power_supply",
+   "name": "Power supply",
+   "parent_id": "product",
+   "reference_mass_kg": 0.53,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "power_supply.1",
+   "name": "Power supply: power supply board",
+   "parent_id": "power_supply",
+   "reference_mass_kg": 0.35,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "power_supply.1.1",
+   "name": "Power supply: power supply board: bare printed circuit board",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.147,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.1.2",
+   "name": "Power supply: power supply board: integrated circuit packages (chips)",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.035,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.1.3",
+   "name": "Power supply: power supply board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.056,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.1.4",
+   "name": "Power supply: power supply board: connectors and sockets",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.077,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.1.5",
+   "name": "Power supply: power supply board: solder",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.0105,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.1.6",
+   "name": "Power supply: power supply board: board-mounted steel shields",
+   "parent_id": "power_supply.1",
+   "reference_mass_kg": 0.0245,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "power_supply.2",
+   "name": "Power supply: steel power supply case",
+   "parent_id": "power_supply",
+   "reference_mass_kg": 0.15,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "power_supply.3",
+   "name": "Power supply: mains inlet socket",
+   "parent_id": "power_supply",
+   "reference_mass_kg": 0.03,
+   "material_class": "pcb",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "cooling",
+   "name": "Cooling",
+   "parent_id": "product",
+   "reference_mass_kg": 0.09,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cooling.1",
+   "name": "Cooling: plastic fans",
+   "parent_id": "cooling",
+   "reference_mass_kg": 0.08,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "cooling.2",
+   "name": "Cooling: fan cables",
+   "parent_id": "cooling",
+   "reference_mass_kg": 0.01,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "front_panel_and_indicators",
+   "name": "Front panel and indicators",
+   "parent_id": "product",
+   "reference_mass_kg": 0.07,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "front_panel_and_indicators.1",
+   "name": "Front panel and indicators: indicator board",
+   "parent_id": "front_panel_and_indicators",
+   "reference_mass_kg": 0.02,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "front_panel_and_indicators.1.1",
+   "name": "Front panel and indicators: indicator board: aluminium-core printed circuit board",
+   "parent_id": "front_panel_and_indicators.1",
+   "reference_mass_kg": 0.011,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "front_panel_and_indicators.1.2",
+   "name": "Front panel and indicators: indicator board: light emitting diodes",
+   "parent_id": "front_panel_and_indicators.1",
+   "reference_mass_kg": 0.003,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "front_panel_and_indicators.1.3",
+   "name": "Front panel and indicators: indicator board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "front_panel_and_indicators.1",
+   "reference_mass_kg": 0.003,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "front_panel_and_indicators.1.4",
+   "name": "Front panel and indicators: indicator board: connectors and sockets",
+   "parent_id": "front_panel_and_indicators.1",
+   "reference_mass_kg": 0.002,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "front_panel_and_indicators.1.5",
+   "name": "Front panel and indicators: indicator board: solder",
+   "parent_id": "front_panel_and_indicators.1",
+   "reference_mass_kg": 0.001,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "front_panel_and_indicators.2",
+   "name": "Front panel and indicators: plastic front bezel",
+   "parent_id": "front_panel_and_indicators",
+   "reference_mass_kg": 0.05,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "small_parts",
+   "name": "Small parts",
+   "parent_id": "product",
+   "reference_mass_kg": 0.11,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "small_parts.1",
+   "name": "Small parts: internal copper cables",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.05,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "small_parts.2",
+   "name": "Small parts: steel screws",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.05,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "small_parts.3",
+   "name": "Small parts: rubber feet",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.01,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Chassis: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.44,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.096,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.192,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main board: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3.75,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0225,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.06,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main board: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.18,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.0048,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.0096,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Port interfaces: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.036,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0024,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0048,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supply: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.75,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0105,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power supply: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.09,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.006,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.012,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cooling: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.12,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0064,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Front panel and indicators: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.1,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0006,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0016,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Front panel and indicators: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.075,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.05,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.03,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.002,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: tube forming and brazing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.02,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0016,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.01,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.03,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.0004,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.02,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.03,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 1.32,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 2.4,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.044,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.192,
+     "unit": "kg"
+    },
+    {
+     "name": "Moulded pulp cushioning",
+     "amount": 0.08,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.032,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.016,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 2.2,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Air freight",
+     "amount": 42.5,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 2.36,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 7 years",
+   "flows": [
+    {
+     "name": "Electricity in use",
+     "amount": 2450,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.88,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 0.264,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 2.84
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 0.288,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "flows": [
+    {
+     "name": "Electronics sent to smelting",
+     "amount": 1.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics, rubber and foam",
+   "flows": [
+    {
+     "name": "Waste plastics and rubber to incineration",
+     "amount": 0.16,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Chassis: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Main board: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Main board: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Port interfaces: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Power supply: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Power supply: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Cooling: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Front panel and indicators: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Front panel and indicators: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Small parts: tube forming and brazing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Use of the product over 7 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Incineration of plastics, rubber and foam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Air freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Electricity in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Electronics sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Moulded pulp cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Waste plastics and rubber to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 0.12,
+  "copper": 0.06,
+  "pcb": 1.4,
+  "plastic": 0.16,
+  "steel": 2.66
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 4.4,
+  "members": [
+   "chassis",
+   "main_board",
+   "port_interfaces",
+   "power_supply",
+   "cooling",
+   "front_panel_and_indicators",
+   "small_parts"
+  ],
+  "members_with_mass": 7,
+  "sum_kg": 4.4,
+  "closes": true
+ }
+}

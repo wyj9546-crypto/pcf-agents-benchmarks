@@ -1,0 +1,1121 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-MCH10",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Petrol walk-behind lawn mower, 46 cm",
+   "parent_id": null,
+   "reference_mass_kg": 27.6,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "deck",
+   "name": "Deck",
+   "parent_id": "product",
+   "reference_mass_kg": 8.5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "deck.1",
+   "name": "Deck: steel cutting deck",
+   "parent_id": "deck",
+   "reference_mass_kg": 8.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "engine",
+   "name": "Engine",
+   "parent_id": "product",
+   "reference_mass_kg": 11.05,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "engine.1",
+   "name": "Engine: aluminium crankcase and cylinder",
+   "parent_id": "engine",
+   "reference_mass_kg": 5.5,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "engine.2",
+   "name": "Engine: forged steel crankshaft and connecting rod",
+   "parent_id": "engine",
+   "reference_mass_kg": 1.3,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "engine.3",
+   "name": "Engine: cast iron cylinder liner",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "casting and machining",
+   "process_kwh_per_kg": 3.0
+  },
+  {
+   "node_id": "engine.4",
+   "name": "Engine: steel flywheel",
+   "parent_id": "engine",
+   "reference_mass_kg": 1.2,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "engine.5",
+   "name": "Engine: aluminium carburettor",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.25,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "engine.6",
+   "name": "Engine: steel muffler",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "engine.7",
+   "name": "Engine: PP fuel tank and shroud",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.9,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "engine.8",
+   "name": "Engine: ignition coil copper winding",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.2,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "engine.9",
+   "name": "Engine: PA recoil starter",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.4,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "engine.10",
+   "name": "Engine: engine oil",
+   "parent_id": "engine",
+   "reference_mass_kg": 0.5,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "cutting_system",
+   "name": "Cutting system",
+   "parent_id": "product",
+   "reference_mass_kg": 1.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "cutting_system.1",
+   "name": "Cutting system: steel blade",
+   "parent_id": "cutting_system",
+   "reference_mass_kg": 0.8,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "cutting_system.2",
+   "name": "Cutting system: steel blade carrier",
+   "parent_id": "cutting_system",
+   "reference_mass_kg": 0.2,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "wheels_and_height_adjustment",
+   "name": "Wheels and height adjustment",
+   "parent_id": "product",
+   "reference_mass_kg": 2.9,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "wheels_and_height_adjustment.1",
+   "name": "Wheels and height adjustment: PP wheels with rubber tread",
+   "parent_id": "wheels_and_height_adjustment",
+   "reference_mass_kg": 1.6,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "wheels_and_height_adjustment.2",
+   "name": "Wheels and height adjustment: steel axles and levers",
+   "parent_id": "wheels_and_height_adjustment",
+   "reference_mass_kg": 1.3,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "handle_and_controls",
+   "name": "Handle and controls",
+   "parent_id": "product",
+   "reference_mass_kg": 2.5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "handle_and_controls.1",
+   "name": "Handle and controls: steel tube handle",
+   "parent_id": "handle_and_controls",
+   "reference_mass_kg": 2.2,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "tube forming and brazing",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "handle_and_controls.2",
+   "name": "Handle and controls: steel control cables",
+   "parent_id": "handle_and_controls",
+   "reference_mass_kg": 0.15,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "handle_and_controls.3",
+   "name": "Handle and controls: PP control levers",
+   "parent_id": "handle_and_controls",
+   "reference_mass_kg": 0.15,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "grass_collection",
+   "name": "Grass collection",
+   "parent_id": "product",
+   "reference_mass_kg": 1.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "grass_collection.1",
+   "name": "Grass collection: textile grass bag",
+   "parent_id": "grass_collection",
+   "reference_mass_kg": 0.5,
+   "material_class": "textile",
+   "primary_partition_member": false,
+   "process": "cutting and sewing",
+   "process_kwh_per_kg": 0.5
+  },
+  {
+   "node_id": "grass_collection.2",
+   "name": "Grass collection: steel bag frame",
+   "parent_id": "grass_collection",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "grass_collection.3",
+   "name": "Grass collection: PP rear flap",
+   "parent_id": "grass_collection",
+   "reference_mass_kg": 0.3,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "small_parts",
+   "name": "Small parts",
+   "parent_id": "product",
+   "reference_mass_kg": 0.45,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "small_parts.1",
+   "name": "Small parts: steel bolts",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "small_parts.2",
+   "name": "Small parts: foam air filter",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.05,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "foaming and cutting",
+   "process_kwh_per_kg": 0.8
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Deck: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 5.1,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.34,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.68,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 8.625,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.23,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.46,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 4.55,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 3.9,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.104,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Coke for melting",
+     "amount": 2.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.96,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.064,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.128,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Engine: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 1.95,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.104,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cutting system: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.04,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.08,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Wheels and height adjustment: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 4.8,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.128,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Wheels and height adjustment: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.78,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.052,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.104,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Handle and controls: tube forming and brazing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 2.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.176,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Grass collection: cutting and sewing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Textile offcuts to incineration",
+     "amount": 0.04,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Grass collection: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.24,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Grass collection: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.45,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.024,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.24,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.35,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 1.05,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.014,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.225,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.012,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: foaming and cutting",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.04,
+     "unit": "kWh"
+    },
+    {
+     "name": "Foam offcuts to incineration",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 8.28,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 14.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.276,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.888,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.37,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.148,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.074,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 13.8,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 261.7,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 14.54,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 10 years",
+   "flows": [
+    {
+     "name": "Petrol",
+     "amount": 60,
+     "unit": "kg"
+    },
+    {
+     "name": "Engine oil changes",
+     "amount": 5,
+     "unit": "kg"
+    },
+    {
+     "name": "Blades and air filters over the life",
+     "amount": 3,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 5.52,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 1.656,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 23.2
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 1.332,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics, rubber and foam",
+   "flows": [
+    {
+     "name": "Waste plastics and rubber to incineration",
+     "amount": 3.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of textiles",
+   "flows": [
+    {
+     "name": "Waste textiles to incineration",
+     "amount": 0.5,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Deck: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Engine: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Engine: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Engine: casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Engine: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Engine: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Cutting system: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Wheels and height adjustment: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Wheels and height adjustment: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Handle and controls: tube forming and brazing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Grass collection: cutting and sewing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Grass collection: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Grass collection: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Small parts: foaming and cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Use of the product over 10 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Incineration of plastics, rubber and foam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Incineration of textiles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Blades and air filters over the life",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Coke for melting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Engine oil changes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Foam offcuts to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Petrol",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_54",
+   "name": "Textile offcuts to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_55",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_56",
+   "name": "Waste plastics and rubber to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_57",
+   "name": "Waste textiles to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_58",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_59",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 5.75,
+  "copper": 0.2,
+  "plastic": 3.4,
+  "steel": 17.25,
+  "textile": 0.5
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 27.6,
+  "members": [
+   "deck",
+   "engine",
+   "cutting_system",
+   "wheels_and_height_adjustment",
+   "handle_and_controls",
+   "grass_collection",
+   "small_parts"
+  ],
+  "members_with_mass": 7,
+  "sum_kg": 27.6,
+  "closes": true
+ }
+}

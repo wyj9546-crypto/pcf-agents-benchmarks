@@ -1,0 +1,2 @@
+# keep every file byte-for-byte (benchmark checksums depend on it)
+* -text

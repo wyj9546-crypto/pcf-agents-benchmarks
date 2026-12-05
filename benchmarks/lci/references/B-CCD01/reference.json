@@ -1,0 +1,1679 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "B-CCD01",
+ "source_type": "public_dataset",
+ "source_family": "Babbitt et al. 2020 laboratory teardown",
+ "source_citation": "Babbitt, Madaka, Althaf, Kasulaitis, Ryen (2020) Scientific Data 7:251; figshare 10.6084/m9.figshare.11306792 v4",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Sony Handycam CCD-TR940 (1998)",
+   "parent_id": null,
+   "reference_mass_kg": 0.8483,
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 12,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "battery",
+   "name": "Battery",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0992,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "battery.aluminum.aluminium_parts",
+   "name": "Battery: aluminium parts",
+   "parent_id": "battery",
+   "reference_mass_kg": 0.0014,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "battery.copper.copper_wires_and_contacts",
+   "name": "Battery: copper wires and contacts",
+   "parent_id": "battery",
+   "reference_mass_kg": 0.0013,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "battery.plastic.battery_housing_pc_abs_plastic",
+   "name": "Battery: battery housing (PC/ABS plastic)",
+   "parent_id": "battery",
+   "reference_mass_kg": 0.019,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "battery.li_ion_battery.lithium_ion_battery_cells",
+   "name": "Battery: lithium-ion battery cells",
+   "parent_id": "battery",
+   "reference_mass_kg": 0.0646,
+   "material_class": "battery_cells",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "Li-ion battery"
+   }
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board",
+   "name": "Battery: battery protection circuit board",
+   "parent_id": "battery",
+   "reference_mass_kg": 0.0129,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 4,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.1",
+   "name": "Battery: battery protection circuit board: bare printed circuit board",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.005418,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.2",
+   "name": "Battery: battery protection circuit board: integrated circuit packages (chips)",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.00129,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.3",
+   "name": "Battery: battery protection circuit board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.002064,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.4",
+   "name": "Battery: battery protection circuit board: connectors and sockets",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.002838,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.5",
+   "name": "Battery: battery protection circuit board: solder",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.000387,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "battery.pcb.battery_protection_circuit_board.6",
+   "name": "Battery: battery protection circuit board: board-mounted steel shields",
+   "parent_id": "battery.pcb.battery_protection_circuit_board",
+   "reference_mass_kg": 0.000903,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "cassette_side",
+   "name": "Cassette Side",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0592,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 5,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "cassette_side.copper.copper_parts_and_wire",
+   "name": "Cassette Side: copper parts and wire",
+   "parent_id": "cassette_side",
+   "reference_mass_kg": 0.0016,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 5,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "cassette_side.steel.steel_parts",
+   "name": "Cassette Side: steel parts",
+   "parent_id": "cassette_side",
+   "reference_mass_kg": 0.0067,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 5,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "cassette_side.plastic.plastic_parts",
+   "name": "Cassette Side: ABS plastic parts",
+   "parent_id": "cassette_side",
+   "reference_mass_kg": 0.0509,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 5,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "eyepiece",
+   "name": "Eyepiece",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0398,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 6,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "eyepiece.plastic.plastic_parts",
+   "name": "Eyepiece: ABS plastic parts",
+   "parent_id": "eyepiece",
+   "reference_mass_kg": 0.0227,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 6,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "name": "Eyepiece: printed circuit board assembly",
+   "parent_id": "eyepiece",
+   "reference_mass_kg": 0.0094,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 6,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.1",
+   "name": "Eyepiece: printed circuit board assembly: bare printed circuit board",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.003948,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.2",
+   "name": "Eyepiece: printed circuit board assembly: integrated circuit packages (chips)",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.00094,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.3",
+   "name": "Eyepiece: printed circuit board assembly: passive components (capacitors, resistors, inductors)",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.001504,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.4",
+   "name": "Eyepiece: printed circuit board assembly: connectors and sockets",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.002068,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.5",
+   "name": "Eyepiece: printed circuit board assembly: solder",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.000282,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.pcb.printed_circuit_board_assembly.6",
+   "name": "Eyepiece: printed circuit board assembly: board-mounted steel shields",
+   "parent_id": "eyepiece.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.000658,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "eyepiece.flat_panel_glass.flat_panel_display_glass",
+   "name": "Eyepiece: flat panel display glass",
+   "parent_id": "eyepiece",
+   "reference_mass_kg": 0.0026,
+   "material_class": "glass",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 6,
+    "column": "Flat panel glass"
+   }
+  },
+  {
+   "node_id": "lens",
+   "name": "Lens",
+   "parent_id": "product",
+   "reference_mass_kg": 0.142,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 7,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "lens.copper.copper_parts_and_wire",
+   "name": "Lens: copper parts and wire",
+   "parent_id": "lens",
+   "reference_mass_kg": 0.0024,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 7,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "lens.steel.steel_parts",
+   "name": "Lens: steel parts",
+   "parent_id": "lens",
+   "reference_mass_kg": 0.0314,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 7,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "lens.plastic.plastic_parts",
+   "name": "Lens: ABS plastic parts",
+   "parent_id": "lens",
+   "reference_mass_kg": 0.0965,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 7,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly",
+   "name": "Lens: printed circuit board assembly",
+   "parent_id": "lens",
+   "reference_mass_kg": 0.01,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 7,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.1",
+   "name": "Lens: printed circuit board assembly: bare printed circuit board",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.0042,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.2",
+   "name": "Lens: printed circuit board assembly: integrated circuit packages (chips)",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.001,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.3",
+   "name": "Lens: printed circuit board assembly: passive components (capacitors, resistors, inductors)",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.0016,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.4",
+   "name": "Lens: printed circuit board assembly: connectors and sockets",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.0022,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.5",
+   "name": "Lens: printed circuit board assembly: solder",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.0003,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "lens.pcb.printed_circuit_board_assembly.6",
+   "name": "Lens: printed circuit board assembly: board-mounted steel shields",
+   "parent_id": "lens.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.0007,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "main_body",
+   "name": "Main body",
+   "parent_id": "product",
+   "reference_mass_kg": 0.3475,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "main_body.aluminum.aluminium_housing_parts",
+   "name": "Main body: aluminium housing parts",
+   "parent_id": "main_body",
+   "reference_mass_kg": 0.0244,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "main_body.copper.copper_parts_and_wire",
+   "name": "Main body: copper parts and wire",
+   "parent_id": "main_body",
+   "reference_mass_kg": 0.016,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "main_body.steel.steel_sheet_parts_and_screws",
+   "name": "Main body: steel sheet parts and screws",
+   "parent_id": "main_body",
+   "reference_mass_kg": 0.1982,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "main_body.plastic.housing_parts_abs_pc_plastic",
+   "name": "Main body: housing parts (ABS/PC plastic)",
+   "parent_id": "main_body",
+   "reference_mass_kg": 0.0464,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "main_body.board",
+   "name": "Main body: main circuit board assembly",
+   "parent_id": "main_body",
+   "reference_mass_kg": 0.0506,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.bare_printed_circuit_board",
+   "name": "Main body: bare printed circuit board",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.02125,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.integrated_circuit_packages_chips",
+   "name": "Main body: integrated circuit packages (chips)",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.00506,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.passive_components_capacitors_resistors_",
+   "name": "Main body: passive components (capacitors, resistors, inductors)",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.0081,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.connectors_and_sockets",
+   "name": "Main body: connectors and sockets",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.01113,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.solder",
+   "name": "Main body: solder",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.00152,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "main_body.board.pcb.other_board_mounted_parts_shields_crysta",
+   "name": "Main body: board-mounted steel shields",
+   "parent_id": "main_body.board",
+   "reference_mass_kg": 0.00354,
+   "material_class": "pcb",
+   "primary_partition_member": false,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 8,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "settings_features",
+   "name": "Settings features",
+   "parent_id": "product",
+   "reference_mass_kg": 0.1465,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "settings_features.aluminum.aluminium_parts",
+   "name": "Settings features: aluminium parts",
+   "parent_id": "settings_features",
+   "reference_mass_kg": 0.0026,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "settings_features.copper.copper_parts_and_wire",
+   "name": "Settings features: copper parts and wire",
+   "parent_id": "settings_features",
+   "reference_mass_kg": 0.002,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "Copper"
+   }
+  },
+  {
+   "node_id": "settings_features.steel.steel_parts",
+   "name": "Settings features: steel parts",
+   "parent_id": "settings_features",
+   "reference_mass_kg": 0.0028,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "Steel"
+   }
+  },
+  {
+   "node_id": "settings_features.plastic.plastic_parts",
+   "name": "Settings features: ABS plastic parts",
+   "parent_id": "settings_features",
+   "reference_mass_kg": 0.1168,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "Plastic"
+   }
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "name": "Settings features: printed circuit board assembly",
+   "parent_id": "settings_features",
+   "reference_mass_kg": 0.0144,
+   "primary_partition_member": false,
+   "process_kwh_per_kg": 5.0,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 9,
+    "column": "PCB"
+   }
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.1",
+   "name": "Settings features: printed circuit board assembly: bare printed circuit board",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.006048,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.2",
+   "name": "Settings features: printed circuit board assembly: integrated circuit packages (chips)",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.00144,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.3",
+   "name": "Settings features: printed circuit board assembly: passive components (capacitors, resistors, inductors)",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.002304,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.4",
+   "name": "Settings features: printed circuit board assembly: connectors and sockets",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.003168,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.5",
+   "name": "Settings features: printed circuit board assembly: solder",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.000432,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "settings_features.pcb.printed_circuit_board_assembly.6",
+   "name": "Settings features: printed circuit board assembly: board-mounted steel shields",
+   "parent_id": "settings_features.pcb.printed_circuit_board_assembly",
+   "reference_mass_kg": 0.001008,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "others",
+   "name": "Others (screws and small fasteners)",
+   "parent_id": "product",
+   "reference_mass_kg": 0.0141,
+   "primary_partition_member": true,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 10,
+    "column": "Total mass (g)"
+   }
+  },
+  {
+   "node_id": "others.aluminum.aluminium_parts",
+   "name": "Others (screws and small fasteners): aluminium parts",
+   "parent_id": "others",
+   "reference_mass_kg": 0.0011,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 10,
+    "column": "Aluminum"
+   }
+  },
+  {
+   "node_id": "others.steel.steel_parts",
+   "name": "Others (screws and small fasteners): steel parts",
+   "parent_id": "others",
+   "reference_mass_kg": 0.013,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6,
+   "source": {
+    "file": "Disassembly Detail_June2020.xlsx",
+    "sheet": "Digital camcorder",
+    "row": 10,
+    "column": "Steel"
+   }
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Battery: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.028,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0015,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Battery: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.065,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0004,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.001,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cassette Side: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.076,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0041,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Eyepiece: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.034,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0018,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Eyepiece: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.047,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0003,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Lens: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.019,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0013,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0025,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Lens: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.145,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0077,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Lens: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.05,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0003,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main body: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.037,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.001,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.002,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main body: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.016,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0013,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main body: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.119,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0079,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0159,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main body: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.07,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0037,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Main body: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.253,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0015,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Settings features: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.175,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0093,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Settings features: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.072,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.0004,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.0012,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Others (screws and small fasteners): sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.008,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0005,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.001,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.008,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.0002,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.0004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.007,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0006,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.006,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0004,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 0.25,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 0.62,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the device",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.149,
+     "unit": "kg"
+    },
+    {
+     "name": "Moulded pulp cushioning",
+     "amount": 0.081,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene bags and film",
+     "amount": 0.011,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and leaflets",
+     "amount": 0.03,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.42,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "flows": [
+    {
+     "name": "Air freight",
+     "amount": 12.3,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution within the United States to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 1.68,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the device over 5 years",
+   "flows": [
+    {
+     "name": "Electricity from the US grid in use",
+     "amount": 10,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded device",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.17,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Manual dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 0.051,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 0.305
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "flows": [
+    {
+     "name": "Circuit boards sent to smelting",
+     "amount": 0.097,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics",
+   "flows": [
+    {
+     "name": "Waste plastics to incineration",
+     "amount": 0.352,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste paper and cardboard",
+     "amount": 0.243,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the lithium-ion battery",
+   "flows": [
+    {
+     "name": "Battery cells sent to recycling",
+     "amount": 0.065,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Disposal of display glass and residues",
+   "flows": [
+    {
+     "name": "Glass and residues to landfill",
+     "amount": 0.003,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Battery: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Battery: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Cassette Side: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Eyepiece: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Eyepiece: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Lens: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Lens: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Lens: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Main body: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Main body: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Main body: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Main body: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Main body: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Settings features: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Settings features: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Others (screws and small fasteners): sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Small parts: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Sub-assembly of modules (display, drives, battery pack)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Final assembly, software loading and functional testing of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Packaging of the device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Transport from the assembly plant in Asia to the United States",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Distribution within the United States to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Use of the device over 5 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Collection and transport of the discarded device",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Manual dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Recycling of metals (steel, aluminium, copper, magnesium)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Treatment of circuit boards in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Incineration of plastics",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Recycling of the lithium-ion battery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Disposal of display glass and residues",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Air freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Battery cells sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Circuit boards sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Electricity from the US grid in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_45",
+   "name": "Glass and residues to landfill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_46",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_47",
+   "name": "Moulded pulp cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_48",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_49",
+   "name": "Polyethylene bags and film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_50",
+   "name": "Printed manual and leaflets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_51",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_52",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_53",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_54",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_55",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_56",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_57",
+   "name": "Waste paper and cardboard",
+   "stage": null
+  },
+  {
+   "process_id": "outside_58",
+   "name": "Waste plastics to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_59",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 0.0295,
+  "battery_cells": 0.0646,
+  "copper": 0.0233,
+  "glass": 0.0026,
+  "pcb": 0.0973,
+  "plastic": 0.3523,
+  "steel": 0.2521
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 0.8483,
+  "members": [
+   "battery",
+   "cassette_side",
+   "eyepiece",
+   "lens",
+   "main_body",
+   "settings_features",
+   "others"
+  ],
+  "members_with_mass": 7,
+  "sum_kg": 0.8483,
+  "closes": true
+ }
+}

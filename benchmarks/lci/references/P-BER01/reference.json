@@ -1,0 +1,612 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-BER01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Lager beer in 0.5 L one-way glass bottles",
+   "parent_id": null,
+   "reference_mass_kg": 163,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Beer",
+   "parent_id": "product",
+   "reference_mass_kg": 101,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Glass bottles (200 x 0.5 L)",
+   "parent_id": "product",
+   "reference_mass_kg": 58,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Crown caps (tinplate steel with liner)",
+   "parent_id": "product",
+   "reference_mass_kg": 0.45,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Paper labels and glue",
+   "parent_id": "product",
+   "reference_mass_kg": 0.25,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c5",
+   "name": "Cardboard cases",
+   "parent_id": "product",
+   "reference_mass_kg": 3.3,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of malt, hops and packaging to the brewery",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 25,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Milling of malt",
+   "flows": [
+    {
+     "name": "Barley malt",
+     "amount": 16,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Maize grits adjunct",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 0.5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Mashing and lautering",
+   "flows": [
+    {
+     "name": "Brewing water",
+     "amount": 180,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Heat (natural gas for steam)",
+     "amount": 25,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Spent grains (sold as animal feed)",
+     "amount": 18,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Wort boiling with hops, whirlpool and wort cooling",
+   "flows": [
+    {
+     "name": "Hops",
+     "amount": 0.15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Heat (natural gas for steam)",
+     "amount": 45,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity for cooling",
+     "amount": 2,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Hot trub",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Fermentation and maturation",
+   "flows": [
+    {
+     "name": "Yeast",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity for refrigeration",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Biogenic CO2 from fermentation",
+     "amount": 3.5,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Surplus yeast",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Filtration",
+   "flows": [
+    {
+     "name": "Kieselguhr filter aid",
+     "amount": 0.15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 0.5,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Spent kieselguhr",
+     "amount": 0.4,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cleaning in place of tanks and lines",
+   "flows": [
+    {
+     "name": "Caustic soda",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Peracetic acid disinfectant",
+     "amount": 0.1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cleaning water",
+     "amount": 250,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Bottle rinsing, filling, capping and tunnel pasteurisation",
+   "flows": [
+    {
+     "name": "Heat (natural gas for steam)",
+     "amount": 40,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 4,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Carbon dioxide for counter-pressure",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Broken glass",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Labelling and packing into cases",
+   "flows": [
+    {
+     "name": "Glass bottles",
+     "amount": 59,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Crown caps",
+     "amount": 0.45,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Paper labels",
+     "amount": 0.25,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cardboard cases",
+     "amount": 3.3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film",
+     "amount": 0.1,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Brewery wastewater treatment",
+   "flows": [
+    {
+     "name": "Wastewater",
+     "amount": 350,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 0.5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the retailer",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 50,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and recycling of glass bottles",
+   "flows": [
+    {
+     "name": "Glass to recycling",
+     "amount": 44,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Glass to landfill",
+     "amount": 14,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of cardboard, caps and labels",
+   "flows": [
+    {
+     "name": "Cardboard to recycling",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Steel caps to recycling",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Barley malt",
+   "amount": 16,
+   "unit": "kg"
+  },
+  {
+   "name": "Heat (natural gas for steam)",
+   "amount": 110,
+   "unit": "MJ"
+  },
+  {
+   "name": "Brewing water",
+   "amount": 180,
+   "unit": "kg"
+  },
+  {
+   "name": "Glass bottles",
+   "amount": 59,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of malt, hops and packaging to the brewery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Milling of malt",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Mashing and lautering",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Wort boiling with hops, whirlpool and wort cooling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Fermentation and maturation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Filtration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Cleaning in place of tanks and lines",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Bottle rinsing, filling, capping and tunnel pasteurisation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Labelling and packing into cases",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Brewery wastewater treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Distribution to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Collection and recycling of glass bottles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Recycling of cardboard, caps and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Barley malt",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Biogenic CO2 from fermentation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Brewing water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Broken glass",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Carbon dioxide for counter-pressure",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Cardboard cases",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Cardboard to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Caustic soda",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Cleaning water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Crown caps",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Electricity for cooling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Electricity for refrigeration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Glass bottles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Glass to landfill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Glass to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Heat (natural gas for steam)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Hops",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Hot trub",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Kieselguhr filter aid",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Maize grits adjunct",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Paper labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Peracetic acid disinfectant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Spent grains (sold as animal feed)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Spent kieselguhr",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Steel caps to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Surplus yeast",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Wastewater",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Yeast",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 163,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5"
+  ],
+  "members_with_mass": 5,
+  "sum_kg": 163.0,
+  "closes": true
+ }
+}

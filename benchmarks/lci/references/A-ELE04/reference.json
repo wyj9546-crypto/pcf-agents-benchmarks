@@ -1,0 +1,864 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-ELE04",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Oil-immersed distribution transformer, 630 kVA, 10/0.4 kV",
+   "parent_id": null,
+   "reference_mass_kg": 2050.5,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "core",
+   "name": "Core",
+   "parent_id": "product",
+   "reference_mass_kg": 785.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "core.1",
+   "name": "Core: grain-oriented electrical steel laminations",
+   "parent_id": "core",
+   "reference_mass_kg": 720.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "stamping and stacking of laminations",
+   "process_kwh_per_kg": 0.8
+  },
+  {
+   "node_id": "core.2",
+   "name": "Core: steel core clamps",
+   "parent_id": "core",
+   "reference_mass_kg": 60.0,
+   "material_class": "steel",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "core.3",
+   "name": "Core: pressboard core insulation",
+   "parent_id": "core",
+   "reference_mass_kg": 5.0,
+   "material_class": null,
+   "primary_partition_member": false,
+   "process": "surface-mount assembly, reflow soldering and testing",
+   "process_kwh_per_kg": 5.0
+  },
+  {
+   "node_id": "low_voltage_windings",
+   "name": "Low-voltage windings",
+   "parent_id": "product",
+   "reference_mass_kg": 222.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "low_voltage_windings.1",
+   "name": "Low-voltage windings: copper low-voltage foil winding",
+   "parent_id": "low_voltage_windings",
+   "reference_mass_kg": 210.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "low_voltage_windings.2",
+   "name": "Low-voltage windings: interlayer insulation paper",
+   "parent_id": "low_voltage_windings",
+   "reference_mass_kg": 12.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "high_voltage_windings",
+   "name": "High-voltage windings",
+   "parent_id": "product",
+   "reference_mass_kg": 223.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "high_voltage_windings.1",
+   "name": "High-voltage windings: copper high-voltage wire winding",
+   "parent_id": "high_voltage_windings",
+   "reference_mass_kg": 190.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "high_voltage_windings.2",
+   "name": "High-voltage windings: cellulose insulation paper and pressboard",
+   "parent_id": "high_voltage_windings",
+   "reference_mass_kg": 33.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "tank",
+   "name": "Tank",
+   "parent_id": "product",
+   "reference_mass_kg": 338.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "tank.1",
+   "name": "Tank: corrugated steel tank walls",
+   "parent_id": "tank",
+   "reference_mass_kg": 230.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "tank.2",
+   "name": "Tank: steel tank cover and base",
+   "parent_id": "tank",
+   "reference_mass_kg": 100.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "tank.3",
+   "name": "Tank: paint",
+   "parent_id": "tank",
+   "reference_mass_kg": 6.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "tank.4",
+   "name": "Tank: rubber gaskets",
+   "parent_id": "tank",
+   "reference_mass_kg": 2.0,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "insulating_oil",
+   "name": "Insulating oil",
+   "parent_id": "product",
+   "reference_mass_kg": 420.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "insulating_oil.1",
+   "name": "Insulating oil: mineral insulating oil",
+   "parent_id": "insulating_oil",
+   "reference_mass_kg": 420.0,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "bushings",
+   "name": "Bushings",
+   "parent_id": "product",
+   "reference_mass_kg": 20.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "bushings.1",
+   "name": "Bushings: porcelain high-voltage bushings",
+   "parent_id": "bushings",
+   "reference_mass_kg": 10.0,
+   "material_class": "mineral",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "bushings.2",
+   "name": "Bushings: porcelain low-voltage bushings",
+   "parent_id": "bushings",
+   "reference_mass_kg": 4.0,
+   "material_class": "mineral",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "bushings.3",
+   "name": "Bushings: brass bushing conductors",
+   "parent_id": "bushings",
+   "reference_mass_kg": 6.0,
+   "material_class": "other_metals",
+   "primary_partition_member": false,
+   "process": "turning and machining of copper alloy",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "tap_changer_and_leads",
+   "name": "Tap changer and leads",
+   "parent_id": "product",
+   "reference_mass_kg": 13.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "tap_changer_and_leads.1",
+   "name": "Tap changer and leads: copper off-circuit tap changer",
+   "parent_id": "tap_changer_and_leads",
+   "reference_mass_kg": 5.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "tap_changer_and_leads.2",
+   "name": "Tap changer and leads: copper connection leads",
+   "parent_id": "tap_changer_and_leads",
+   "reference_mass_kg": 8.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "accessories",
+   "name": "Accessories",
+   "parent_id": "product",
+   "reference_mass_kg": 29.5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "accessories.1",
+   "name": "Accessories: oil level gauge and thermometer",
+   "parent_id": "accessories",
+   "reference_mass_kg": 1.0,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "accessories.1.1",
+   "name": "Accessories: steel gauge housings",
+   "parent_id": "accessories.1",
+   "reference_mass_kg": 0.5,
+   "primary_partition_member": false,
+   "material_class": "steel"
+  },
+  {
+   "node_id": "accessories.1.2",
+   "name": "Accessories: gauge glass dials",
+   "parent_id": "accessories.1",
+   "reference_mass_kg": 0.2,
+   "primary_partition_member": false,
+   "material_class": "glass"
+  },
+  {
+   "node_id": "accessories.1.3",
+   "name": "Accessories: brass sensing elements",
+   "parent_id": "accessories.1",
+   "reference_mass_kg": 0.3,
+   "primary_partition_member": false,
+   "material_class": "other_metals"
+  },
+  {
+   "node_id": "accessories.2",
+   "name": "Accessories: brass pressure relief valve",
+   "parent_id": "accessories",
+   "reference_mass_kg": 1.5,
+   "material_class": "other_metals",
+   "primary_partition_member": false,
+   "process": "turning and machining of copper alloy",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "accessories.3",
+   "name": "Accessories: steel rollers and lifting lugs",
+   "parent_id": "accessories",
+   "reference_mass_kg": 25.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "accessories.4",
+   "name": "Accessories: copper earthing terminals",
+   "parent_id": "accessories",
+   "reference_mass_kg": 1.0,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "accessories.5",
+   "name": "Accessories: steel drain valve",
+   "parent_id": "accessories",
+   "reference_mass_kg": 1.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Core: stamping and stacking of laminations",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 576.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 57.6,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Core: surface-mount assembly, reflow soldering and testing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 25.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Solder paste (tin-silver-copper)",
+     "amount": 0.15,
+     "unit": "kg"
+    },
+    {
+     "name": "Rejected circuit boards to metal recovery",
+     "amount": 0.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Low-voltage windings: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 210.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 630.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 8.4,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 16.8,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "High-voltage windings: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 190.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 570.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 7.6,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 15.2,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Tank: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 198.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 13.2,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 26.4,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Accessories: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 15.6,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 1.04,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 2.08,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 4.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 6.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.16,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: turning and machining of copper alloy",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 11.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Non-ferrous metal scrap to recycling",
+     "amount": 0.6,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 14.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 1.12,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 615.15,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 1025.45,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 20.505,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Wooden crate",
+     "amount": 12.3,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene foam cushioning",
+     "amount": 5.125,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 2.05,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 1.025,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 1025.25,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 18639.0,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 1035.5,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 30 years",
+   "flows": [
+    {
+     "name": "Electricity in use",
+     "amount": 240000,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 410.1,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 123.03,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 1557.5
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 18.45,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Core: stamping and stacking of laminations",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Core: surface-mount assembly, reflow soldering and testing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Low-voltage windings: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "High-voltage windings: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Tank: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Accessories: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Small parts: turning and machining of copper alloy",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Small parts: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Use of the product over 30 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Electricity in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Non-ferrous metal scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Polyethylene foam cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Rejected circuit boards to metal recovery",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Solder paste (tin-silver-copper)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Wooden crate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "copper": 414.0,
+  "mineral": 14.0,
+  "other_metals": 7.8,
+  "plastic": 2.0,
+  "steel": 1136.5,
+  "glass": 0.2
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 2050.5,
+  "members": [
+   "core",
+   "low_voltage_windings",
+   "high_voltage_windings",
+   "tank",
+   "insulating_oil",
+   "bushings",
+   "tap_changer_and_leads",
+   "accessories"
+  ],
+  "members_with_mass": 8,
+  "sum_kg": 2050.5,
+  "closes": true
+ }
+}

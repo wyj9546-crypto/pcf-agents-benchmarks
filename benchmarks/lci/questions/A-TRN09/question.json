@@ -1,0 +1,5 @@
+{
+ "case_id": "A-TRN09",
+ "question": "请为 1 件驱动电机（150 kW 永磁同步）（Traction motor, 150 kW permanent magnet synchronous）（整机 63.29 kg，不含包装）建立生命周期清单，范围从原材料获取到产品出厂。",
+ "boundary": "cradle-to-gate"
+}

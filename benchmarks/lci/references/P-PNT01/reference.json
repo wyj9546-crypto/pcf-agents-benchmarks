@@ -1,0 +1,382 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-PNT01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Water-based interior wall paint in 10 L pails",
+   "parent_id": null,
+   "reference_mass_kg": 1030,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Paint",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c1.1",
+   "name": "Water",
+   "parent_id": "c1",
+   "reference_mass_kg": 380,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.2",
+   "name": "Calcium carbonate filler",
+   "parent_id": "c1",
+   "reference_mass_kg": 300,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.3",
+   "name": "Titanium dioxide pigment",
+   "parent_id": "c1",
+   "reference_mass_kg": 150,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.4",
+   "name": "Acrylic binder dispersion",
+   "parent_id": "c1",
+   "reference_mass_kg": 130,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.5",
+   "name": "Additives (dispersant, thickener, defoamer, preservative)",
+   "parent_id": "c1",
+   "reference_mass_kg": 40,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c2",
+   "name": "Polypropylene pails with lids",
+   "parent_id": "product",
+   "reference_mass_kg": 28,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Steel handles and labels",
+   "parent_id": "product",
+   "reference_mass_kg": 2,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of raw materials to the paint plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Pigment dispersion in a high-speed dissolver",
+   "flows": [
+    {
+     "name": "Titanium dioxide pigment",
+     "amount": 151,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Calcium carbonate filler",
+     "amount": 302,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Process water",
+     "amount": 385,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Dispersant and thickener additives",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 25,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Let-down: mixing in the binder",
+   "flows": [
+    {
+     "name": "Acrylic binder dispersion",
+     "amount": 131,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 8,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Filtration and quality control",
+   "flows": [
+    {
+     "name": "Filter residues",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Filling into pails",
+   "flows": [
+    {
+     "name": "Polypropylene pails with lids",
+     "amount": 28,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Steel handles",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 4,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cleaning of tanks and lines",
+   "flows": [
+    {
+     "name": "Cleaning water",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 150,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Paint sludge to disposal",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Palletising",
+   "flows": [
+    {
+     "name": "Stretch film",
+     "amount": 0.8,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wooden pallets",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the retailer",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 250,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Titanium dioxide pigment",
+   "amount": 151,
+   "unit": "kg"
+  },
+  {
+   "name": "Acrylic binder dispersion",
+   "amount": 131,
+   "unit": "kg"
+  },
+  {
+   "name": "Calcium carbonate filler",
+   "amount": 302,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 37,
+   "unit": "kWh"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of raw materials to the paint plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Pigment dispersion in a high-speed dissolver",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Let-down: mixing in the binder",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Filtration and quality control",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Filling into pails",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Cleaning of tanks and lines",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Distribution to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Acrylic binder dispersion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Calcium carbonate filler",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Cleaning water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Dispersant and thickener additives",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Filter residues",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Paint sludge to disposal",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Polypropylene pails with lids",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Steel handles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Titanium dioxide pigment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Wastewater to treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1030,
+  "members": [
+   "c1",
+   "c2",
+   "c3"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 1030,
+  "closes": true
+ }
+}

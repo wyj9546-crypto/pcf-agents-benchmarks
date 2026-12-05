@@ -1,0 +1,530 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-JNS01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Denim jeans, 600 g",
+   "parent_id": null,
+   "reference_mass_kg": 63,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Indigo denim fabric",
+   "parent_id": "product",
+   "reference_mass_kg": 53,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Pocket lining fabric",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Sewing thread",
+   "parent_id": "product",
+   "reference_mass_kg": 1.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Zippers (brass teeth, polyester tape)",
+   "parent_id": "product",
+   "reference_mass_kg": 1.5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c5",
+   "name": "Buttons and rivets (brass and steel)",
+   "parent_id": "product",
+   "reference_mass_kg": 1.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c6",
+   "name": "Labels (leather patch and paper)",
+   "parent_id": "product",
+   "reference_mass_kg": 0.3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c7",
+   "name": "Polybags and cartons",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Shipping of cotton lint to the mill",
+   "flows": [
+    {
+     "name": "Cotton lint",
+     "amount": 72,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sea freight",
+     "amount": 700,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Spinning",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 200,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cotton waste",
+     "amount": 9,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Indigo rope dyeing and sizing of warp yarn",
+   "flows": [
+    {
+     "name": "Indigo dye",
+     "amount": 0.9,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sodium hydrosulfite",
+     "amount": 1.2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Caustic soda",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Starch size",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Process water",
+     "amount": 600,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Heat (steam)",
+     "amount": 300,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Weaving",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 110,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Fabric finishing and sanforising",
+   "flows": [
+    {
+     "name": "Heat (steam)",
+     "amount": 250,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cutting",
+   "flows": [
+    {
+     "name": "Fabric offcuts",
+     "amount": 9,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sewing and attaching trims",
+   "flows": [
+    {
+     "name": "Zippers",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Brass buttons and rivets",
+     "amount": 1.0,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sewing thread",
+     "amount": 1.2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 45,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Garment washing with stones and enzymes",
+   "flows": [
+    {
+     "name": "Process water",
+     "amount": 3500,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Pumice stones",
+     "amount": 20,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cellulase enzymes",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Heat (steam)",
+     "amount": 600,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 50,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 3900,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Pumice sludge",
+     "amount": 25,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Tumble drying and pressing",
+   "flows": [
+    {
+     "name": "Natural gas for dryers",
+     "amount": 300,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Labelling and packing",
+   "flows": [
+    {
+     "name": "Labels",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cardboard cartons",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Shipping to the retailer",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 600,
+     "unit": "tkm",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 40,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Cotton lint",
+   "amount": 72,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 455,
+   "unit": "kWh"
+  },
+  {
+   "name": "Process water",
+   "amount": 4100,
+   "unit": "kg"
+  },
+  {
+   "name": "Heat (steam)",
+   "amount": 1150,
+   "unit": "MJ"
+  },
+  {
+   "name": "Wastewater to treatment",
+   "amount": 3900,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Shipping of cotton lint to the mill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Spinning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Indigo rope dyeing and sizing of warp yarn",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Weaving",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Fabric finishing and sanforising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Sewing and attaching trims",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Garment washing with stones and enzymes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Tumble drying and pressing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Labelling and packing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Shipping to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Brass buttons and rivets",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Cardboard cartons",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Caustic soda",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Cellulase enzymes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Cotton lint",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Cotton waste",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Fabric offcuts",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Heat (steam)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Indigo dye",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Natural gas for dryers",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Pumice sludge",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Pumice stones",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Sewing thread",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Sodium hydrosulfite",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Starch size",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Wastewater to treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Zippers",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 63,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6",
+   "c7"
+  ],
+  "members_with_mass": 7,
+  "sum_kg": 63.0,
+  "closes": true
+ }
+}

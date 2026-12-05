@@ -1,0 +1,295 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-SUL01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Sulfuric acid 98%, contact process from sulfur",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Sulfuric acid (H2SO4)",
+   "parent_id": "product",
+   "reference_mass_kg": 980,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Water",
+   "parent_id": "product",
+   "reference_mass_kg": 20,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Delivery of liquid sulfur",
+   "flows": [
+    {
+     "name": "Liquid sulfur",
+     "amount": 327,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Rail freight",
+     "amount": 100,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sulfur melting, filtration and burning",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Combustion air (dried)",
+     "amount": 2300,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Waste heat boiler",
+   "flows": [
+    {
+     "name": "Boiler feed water",
+     "amount": 1300,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Steam exported",
+     "amount": 3500,
+     "unit": "MJ",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Catalytic conversion of SO2 to SO3",
+   "flows": [
+    {
+     "name": "Vanadium pentoxide catalyst",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 30,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Absorption and acid cooling",
+   "flows": [
+    {
+     "name": "Process water",
+     "amount": 190,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling water make-up",
+     "amount": 2500,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Tail gas release",
+   "flows": [
+    {
+     "name": "Sulfur dioxide",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Acid mist",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Storage and loading",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 2,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Spent catalyst",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Liquid sulfur",
+   "amount": 327,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 57,
+   "unit": "kWh"
+  },
+  {
+   "name": "Steam exported",
+   "amount": 3500,
+   "unit": "MJ"
+  },
+  {
+   "name": "Sulfur dioxide",
+   "amount": 2,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Delivery of liquid sulfur",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Sulfur melting, filtration and burning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Waste heat boiler",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Catalytic conversion of SO2 to SO3",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Absorption and acid cooling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Tail gas release",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Storage and loading",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Acid mist",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Boiler feed water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Combustion air (dried)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Cooling water make-up",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Liquid sulfur",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Rail freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Spent catalyst",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Steam exported",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Sulfur dioxide",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Vanadium pentoxide catalyst",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1",
+   "c2"
+  ],
+  "members_with_mass": 2,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

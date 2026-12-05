@@ -1,0 +1,494 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-FUR04",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Solid oak dining table, 180 x 90 cm",
+   "parent_id": null,
+   "reference_mass_kg": 38.1,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "table_top",
+   "name": "Table top",
+   "parent_id": "product",
+   "reference_mass_kg": 24.3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "table_top.1",
+   "name": "Table top: oak boards of the table top",
+   "parent_id": "table_top",
+   "reference_mass_kg": 24.0,
+   "material_class": "wood",
+   "primary_partition_member": false,
+   "process": "sawing, machining and surface finishing",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "table_top.2",
+   "name": "Table top: wood glue",
+   "parent_id": "table_top",
+   "reference_mass_kg": 0.3,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "frame_and_legs",
+   "name": "Frame and legs",
+   "parent_id": "product",
+   "reference_mass_kg": 12.6,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "frame_and_legs.1",
+   "name": "Frame and legs: oak legs",
+   "parent_id": "frame_and_legs",
+   "reference_mass_kg": 9.0,
+   "material_class": "wood",
+   "primary_partition_member": false,
+   "process": "sawing, machining and surface finishing",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "frame_and_legs.2",
+   "name": "Frame and legs: oak aprons",
+   "parent_id": "frame_and_legs",
+   "reference_mass_kg": 3.6,
+   "material_class": "wood",
+   "primary_partition_member": false,
+   "process": "sawing, machining and surface finishing",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "fittings_and_finish",
+   "name": "Fittings and finish",
+   "parent_id": "product",
+   "reference_mass_kg": 1.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "fittings_and_finish.1",
+   "name": "Fittings and finish: steel corner brackets and bolts",
+   "parent_id": "fittings_and_finish",
+   "reference_mass_kg": 0.9,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "fittings_and_finish.2",
+   "name": "Fittings and finish: hardwax oil finish",
+   "parent_id": "fittings_and_finish",
+   "reference_mass_kg": 0.3,
+   "material_class": null,
+   "primary_partition_member": false
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Table top: sawing, machining and surface finishing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 14.4,
+     "unit": "kWh"
+    },
+    {
+     "name": "Water-based wood lacquer",
+     "amount": 0.96,
+     "unit": "kg"
+    },
+    {
+     "name": "Wood offcuts to incineration",
+     "amount": 1.92,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Frame and legs: sawing, machining and surface finishing",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 7.56,
+     "unit": "kWh"
+    },
+    {
+     "name": "Water-based wood lacquer",
+     "amount": 0.504,
+     "unit": "kg"
+    },
+    {
+     "name": "Wood offcuts to incineration",
+     "amount": 1.008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Fittings and finish: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.54,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.036,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.072,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 11.43,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 19.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.381,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 1.203,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.501,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.201,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.1,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 19.05,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Sea freight",
+     "amount": 360.9,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 20.05,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 20 years",
+   "flows": [
+    {
+     "name": "Maintenance oil",
+     "amount": 1.5,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 7.62,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 2.286,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 0.9
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 1.804,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of wood",
+   "flows": [
+    {
+     "name": "Waste wood to incineration",
+     "amount": 36.6,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Table top: sawing, machining and surface finishing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Frame and legs: sawing, machining and surface finishing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Fittings and finish: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Use of the product over 20 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Incineration of wood",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Maintenance oil",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Sea freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Waste wood to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Water-based wood lacquer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Wood offcuts to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "steel": 0.9,
+  "wood": 36.6
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 38.1,
+  "members": [
+   "table_top",
+   "frame_and_legs",
+   "fittings_and_finish"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 38.1,
+  "closes": true
+ }
+}

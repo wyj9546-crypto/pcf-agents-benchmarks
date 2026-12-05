@@ -1,0 +1,378 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-PBD01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Testliner from recovered paper",
+   "parent_id": null,
+   "reference_mass_kg": 1000,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Recovered paper fibre",
+   "parent_id": "product",
+   "reference_mass_kg": 890,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Starch (surface size)",
+   "parent_id": "product",
+   "reference_mass_kg": 35,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Fillers and additives",
+   "parent_id": "product",
+   "reference_mass_kg": 5,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Moisture",
+   "parent_id": "product",
+   "reference_mass_kg": 70,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Collection and transport of recovered paper",
+   "flows": [
+    {
+     "name": "Recovered paper",
+     "amount": 1100,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Road freight",
+     "amount": 200,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Pulping",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Process water",
+     "amount": 5500,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Screening and cleaning",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 50,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Pulper rejects to incineration",
+     "amount": 90,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Refining",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 80,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Forming and pressing on the paper machine",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 250,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Retention and wet-strength additives",
+     "amount": 5,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drying",
+   "flows": [
+    {
+     "name": "Natural gas for steam",
+     "amount": 4800,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "CO2 from gas combustion",
+     "amount": 270,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Water vapour",
+     "amount": 1100,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Surface sizing with starch",
+   "flows": [
+    {
+     "name": "Starch",
+     "amount": 35,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Winding and reel cutting",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Trim returned to the pulper",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Effluent treatment",
+   "flows": [
+    {
+     "name": "Wastewater",
+     "amount": 5000,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Sludge",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Reel wrapping and loading",
+   "flows": [
+    {
+     "name": "Polyethylene wrapping film",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Recovered paper",
+   "amount": 1100,
+   "unit": "kg"
+  },
+  {
+   "name": "Natural gas for steam",
+   "amount": 4800,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 475,
+   "unit": "kWh"
+  },
+  {
+   "name": "Pulper rejects to incineration",
+   "amount": 90,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Collection and transport of recovered paper",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Pulping",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Screening and cleaning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Refining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Forming and pressing on the paper machine",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Drying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Surface sizing with starch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Winding and reel cutting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Effluent treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Reel wrapping and loading",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "CO2 from gas combustion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Natural gas for steam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Polyethylene wrapping film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Process water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Pulper rejects to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Recovered paper",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Retention and wet-strength additives",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Sludge",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Starch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Trim returned to the pulper",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Wastewater",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Water vapour",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1000,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "members_with_mass": 4,
+  "sum_kg": 1000,
+  "closes": true
+ }
+}

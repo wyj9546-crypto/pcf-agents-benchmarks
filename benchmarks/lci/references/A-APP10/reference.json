@@ -1,0 +1,834 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-APP10",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Electric kettle, 1.7 L, 2200 W",
+   "parent_id": null,
+   "reference_mass_kg": 1.11,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "body",
+   "name": "Body",
+   "parent_id": "product",
+   "reference_mass_kg": 0.57,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "body.1",
+   "name": "Body: stainless steel jug",
+   "parent_id": "body",
+   "reference_mass_kg": 0.35,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "body.2",
+   "name": "Body: PP lid and handle",
+   "parent_id": "body",
+   "reference_mass_kg": 0.2,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "body.3",
+   "name": "Body: PP water gauge window",
+   "parent_id": "body",
+   "reference_mass_kg": 0.02,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "heating_base",
+   "name": "Heating base",
+   "parent_id": "product",
+   "reference_mass_kg": 0.22,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "heating_base.1",
+   "name": "Heating base: stainless steel heating plate with element",
+   "parent_id": "heating_base",
+   "reference_mass_kg": 0.18,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "heating_base.2",
+   "name": "Heating base: bimetal thermostat control",
+   "parent_id": "heating_base",
+   "reference_mass_kg": 0.03,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "heating_base.2.1",
+   "name": "Heating base: bimetal thermostat control: phenolic resin housing",
+   "parent_id": "heating_base.2",
+   "reference_mass_kg": 0.012,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "heating_base.2.2",
+   "name": "Heating base: bimetal thermostat control: bimetal disc and steel springs",
+   "parent_id": "heating_base.2",
+   "reference_mass_kg": 0.0075,
+   "primary_partition_member": false,
+   "material_class": "steel"
+  },
+  {
+   "node_id": "heating_base.2.3",
+   "name": "Heating base: bimetal thermostat control: brass terminals",
+   "parent_id": "heating_base.2",
+   "reference_mass_kg": 0.0075,
+   "primary_partition_member": false,
+   "material_class": "other_metals"
+  },
+  {
+   "node_id": "heating_base.2.4",
+   "name": "Heating base: bimetal thermostat control: copper lead wires",
+   "parent_id": "heating_base.2",
+   "reference_mass_kg": 0.003,
+   "primary_partition_member": false,
+   "material_class": "copper"
+  },
+  {
+   "node_id": "heating_base.3",
+   "name": "Heating base: silicone rubber seal",
+   "parent_id": "heating_base",
+   "reference_mass_kg": 0.01,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "power_base",
+   "name": "Power base",
+   "parent_id": "product",
+   "reference_mass_kg": 0.3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "power_base.1",
+   "name": "Power base: PP base housing",
+   "parent_id": "power_base",
+   "reference_mass_kg": 0.1,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "power_base.2",
+   "name": "Power base: brass connector contacts",
+   "parent_id": "power_base",
+   "reference_mass_kg": 0.02,
+   "material_class": "other_metals",
+   "primary_partition_member": false,
+   "process": "turning and machining of copper alloy",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "power_base.3",
+   "name": "Power base: mains cable",
+   "parent_id": "power_base",
+   "reference_mass_kg": 0.18,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and cable extrusion",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "small_parts",
+   "name": "Small parts",
+   "parent_id": "product",
+   "reference_mass_kg": 0.02,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "small_parts.1",
+   "name": "Small parts: steel screws",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.01,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  },
+  {
+   "node_id": "small_parts.2",
+   "name": "Small parts: indicator light",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.005,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "small_parts.2.1",
+   "name": "Small parts: indicator light: polycarbonate lens and housing",
+   "parent_id": "small_parts.2",
+   "reference_mass_kg": 0.00225,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "small_parts.2.2",
+   "name": "Small parts: indicator light: LED light source board",
+   "parent_id": "small_parts.2",
+   "reference_mass_kg": 0.0015,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "small_parts.2.2.1",
+   "name": "Small parts: indicator light: LED light source board: aluminium-core printed circuit board",
+   "parent_id": "small_parts.2.2",
+   "reference_mass_kg": 0.000825,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "small_parts.2.2.2",
+   "name": "Small parts: indicator light: LED light source board: light emitting diodes",
+   "parent_id": "small_parts.2.2",
+   "reference_mass_kg": 0.000225,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "small_parts.2.2.3",
+   "name": "Small parts: indicator light: LED light source board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "small_parts.2.2",
+   "reference_mass_kg": 0.000225,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "small_parts.2.2.4",
+   "name": "Small parts: indicator light: LED light source board: connectors and sockets",
+   "parent_id": "small_parts.2.2",
+   "reference_mass_kg": 0.00015,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "small_parts.2.2.5",
+   "name": "Small parts: indicator light: LED light source board: solder",
+   "parent_id": "small_parts.2.2",
+   "reference_mass_kg": 7.5e-05,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "small_parts.2.3",
+   "name": "Small parts: indicator light: aluminium heat sink",
+   "parent_id": "small_parts.2",
+   "reference_mass_kg": 0.00075,
+   "primary_partition_member": false,
+   "material_class": "aluminium"
+  },
+  {
+   "node_id": "small_parts.2.4",
+   "name": "Small parts: indicator light: copper lead wires",
+   "parent_id": "small_parts.2",
+   "reference_mass_kg": 0.0005,
+   "primary_partition_member": false,
+   "material_class": "copper"
+  },
+  {
+   "node_id": "small_parts.3",
+   "name": "Small parts: PP mesh filter",
+   "parent_id": "small_parts",
+   "reference_mass_kg": 0.005,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Body: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.21,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.014,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Body: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.33,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0176,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Heating base: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.108,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0072,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0144,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power base: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.15,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power base: turning and machining of copper alloy",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.03,
+     "unit": "kWh"
+    },
+    {
+     "name": "Non-ferrous metal scrap to recycling",
+     "amount": 0.0016,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Power base: wire drawing and cable extrusion",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.18,
+     "unit": "kWh"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.0144,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.02,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.03,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.006,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.0004,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.0008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.007,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.0004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 0.33,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 0.76,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.011,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 0.094,
+     "unit": "kg"
+    },
+    {
+     "name": "Moulded pulp cushioning",
+     "amount": 0.039,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.56,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "flows": [
+    {
+     "name": "Air freight",
+     "amount": 11.4,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.63,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "use",
+   "name": "Use of the product over 5 years",
+   "flows": [
+    {
+     "name": "Electricity in use",
+     "amount": 400,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and transport of the discarded product",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 0.22,
+     "unit": "tkm"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Dismantling, shredding and sorting",
+   "flows": [
+    {
+     "name": "Electricity for dismantling and shredding",
+     "amount": 0.067,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of metals",
+   "flows": [
+    {
+     "name": "Metal scrap sent to recycling",
+     "unit": "kg",
+     "amount": 0.74
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of the packaging",
+   "flows": [
+    {
+     "name": "Waste packaging",
+     "amount": 0.14,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "flows": [
+    {
+     "name": "Electronics sent to smelting",
+     "amount": 0.035,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Incineration of plastics, rubber and foam",
+   "flows": [
+    {
+     "name": "Waste plastics and rubber to incineration",
+     "amount": 0.335,
+     "unit": "kg"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Body: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Body: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Heating base: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Power base: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Power base: turning and machining of copper alloy",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Power base: wire drawing and cable extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Long-distance transport from the assembly plant to the market",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Use of the product over 5 years",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Collection and transport of the discarded product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Dismantling, shredding and sorting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Recycling of metals",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Recycling of the packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Treatment of circuit boards and electronics in a metal smelter",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Incineration of plastics, rubber and foam",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Air freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Electricity for dismantling and shredding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Electricity in use",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Electronics sent to smelting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Metal scrap sent to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Moulded pulp cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Non-ferrous metal scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_35",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_36",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_37",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_38",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_39",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_40",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_41",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_42",
+   "name": "Waste packaging",
+   "stage": null
+  },
+  {
+   "process_id": "outside_43",
+   "name": "Waste plastics and rubber to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_44",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "copper": 0.1835,
+  "other_metals": 0.0275,
+  "pcb": 0.0015,
+  "plastic": 0.34925,
+  "steel": 0.5475,
+  "aluminium": 0.00075
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1.11,
+  "members": [
+   "body",
+   "heating_base",
+   "power_base",
+   "small_parts"
+  ],
+  "members_with_mass": 4,
+  "sum_kg": 1.11,
+  "closes": true
+ }
+}

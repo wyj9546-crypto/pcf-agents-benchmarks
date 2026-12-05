@@ -1,0 +1,411 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-MLK01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Pasteurised whole milk in 1 L beverage cartons",
+   "parent_id": null,
+   "reference_mass_kg": 1075,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Milk",
+   "parent_id": "product",
+   "reference_mass_kg": 1030,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Beverage cartons (paperboard with polyethylene)",
+   "parent_id": "product",
+   "reference_mass_kg": 30,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Plastic caps (HDPE)",
+   "parent_id": "product",
+   "reference_mass_kg": 3,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "Cardboard trays",
+   "parent_id": "product",
+   "reference_mass_kg": 12,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Collection of raw milk from farms in refrigerated tankers",
+   "flows": [
+    {
+     "name": "Raw milk",
+     "amount": 1045,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Refrigerated road freight",
+     "amount": 80,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Reception, clarification and fat standardisation",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 8,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Surplus cream (co-product)",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Homogenisation",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Pasteurisation",
+   "flows": [
+    {
+     "name": "Heat (natural gas for steam)",
+     "amount": 180,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cooling and cold storage",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Refrigerant leakage",
+     "amount": 0.005,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Filling into cartons and capping",
+   "flows": [
+    {
+     "name": "Beverage cartons",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Plastic caps",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 12,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cleaning in place of tanks and lines",
+   "flows": [
+    {
+     "name": "Caustic soda",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Nitric acid",
+     "amount": 0.8,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Cleaning water",
+     "amount": 1500,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 1600,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packing in trays and palletising",
+   "flows": [
+    {
+     "name": "Cardboard trays",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Chilled distribution to the retailer",
+   "flows": [
+    {
+     "name": "Refrigerated road freight",
+     "amount": 150,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling of cartons, caps and trays",
+   "flows": [
+    {
+     "name": "Cartons to recycling",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Cartons and caps to incineration",
+     "amount": 21,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Cardboard to recycling",
+     "amount": 12,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Raw milk",
+   "amount": 1045,
+   "unit": "kg"
+  },
+  {
+   "name": "Heat (natural gas for steam)",
+   "amount": 180,
+   "unit": "MJ"
+  },
+  {
+   "name": "Electricity",
+   "amount": 50,
+   "unit": "kWh"
+  },
+  {
+   "name": "Cleaning water",
+   "amount": 1500,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Collection of raw milk from farms in refrigerated tankers",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Reception, clarification and fat standardisation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Homogenisation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Pasteurisation",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Cooling and cold storage",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Filling into cartons and capping",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Cleaning in place of tanks and lines",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Packing in trays and palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Chilled distribution to the retailer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Recycling of cartons, caps and trays",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Beverage cartons",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Cardboard to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Cardboard trays",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Cartons and caps to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Cartons to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Caustic soda",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Cleaning water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Heat (natural gas for steam)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Nitric acid",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Plastic caps",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Raw milk",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Refrigerant leakage",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Refrigerated road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Surplus cream (co-product)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Wastewater to treatment",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1075,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "members_with_mass": 4,
+  "sum_kg": 1075,
+  "closes": true
+ }
+}

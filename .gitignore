@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# built from your own ecoinvent licence; never commit
+data/
+benchmarks/mapping/catalogue_records.jsonl
+
+# run outputs
+runs/
+outputs/
+*.log
+ledger_usd.jsonl*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

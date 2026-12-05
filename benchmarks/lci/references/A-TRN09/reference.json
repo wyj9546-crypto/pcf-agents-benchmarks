@@ -1,0 +1,906 @@
+{
+ "schema_version": "lci-reference/v4",
+ "visibility": "evaluator_only",
+ "product_id": "A-TRN09",
+ "product_type": "assembled",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Traction motor, 150 kW permanent magnet synchronous",
+   "parent_id": null,
+   "reference_mass_kg": 63.29,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "stator_core",
+   "name": "Stator core",
+   "parent_id": "product",
+   "reference_mass_kg": 19.0,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "stator_core.1",
+   "name": "Stator core: electrical steel stator laminations",
+   "parent_id": "stator_core",
+   "reference_mass_kg": 19.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "stamping and stacking of laminations",
+   "process_kwh_per_kg": 0.8
+  },
+  {
+   "node_id": "stator_winding",
+   "name": "Stator winding",
+   "parent_id": "product",
+   "reference_mass_kg": 8.7,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "stator_winding.1",
+   "name": "Stator winding: copper hairpin windings",
+   "parent_id": "stator_winding",
+   "reference_mass_kg": 7.5,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "stator_winding.2",
+   "name": "Stator winding: slot liner insulation paper",
+   "parent_id": "stator_winding",
+   "reference_mass_kg": 0.3,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "stator_winding.3",
+   "name": "Stator winding: impregnation resin",
+   "parent_id": "stator_winding",
+   "reference_mass_kg": 0.5,
+   "material_class": "plastic",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "stator_winding.4",
+   "name": "Stator winding: copper busbar ring",
+   "parent_id": "stator_winding",
+   "reference_mass_kg": 0.4,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "rotor",
+   "name": "Rotor",
+   "parent_id": "product",
+   "reference_mass_kg": 17.1,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "rotor.1",
+   "name": "Rotor: electrical steel rotor laminations",
+   "parent_id": "rotor",
+   "reference_mass_kg": 9.0,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "stamping and stacking of laminations",
+   "process_kwh_per_kg": 0.8
+  },
+  {
+   "node_id": "rotor.2",
+   "name": "Rotor: neodymium magnets",
+   "parent_id": "rotor",
+   "reference_mass_kg": 1.9,
+   "material_class": "other_metals",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "rotor.3",
+   "name": "Rotor: steel shaft",
+   "parent_id": "rotor",
+   "reference_mass_kg": 5.5,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "rotor.4",
+   "name": "Rotor: aluminium balancing end plates",
+   "parent_id": "rotor",
+   "reference_mass_kg": 0.6,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "rotor.5",
+   "name": "Rotor: magnet fixing resin",
+   "parent_id": "rotor",
+   "reference_mass_kg": 0.1,
+   "material_class": "plastic",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "housing",
+   "name": "Housing",
+   "parent_id": "product",
+   "reference_mass_kg": 12.15,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "housing.1",
+   "name": "Housing: aluminium housing with cooling jacket",
+   "parent_id": "housing",
+   "reference_mass_kg": 12.0,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "die casting and machining",
+   "process_kwh_per_kg": 4.0
+  },
+  {
+   "node_id": "housing.2",
+   "name": "Housing: rubber coolant seals",
+   "parent_id": "housing",
+   "reference_mass_kg": 0.05,
+   "material_class": "plastic",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "housing.3",
+   "name": "Housing: steel coolant fittings",
+   "parent_id": "housing",
+   "reference_mass_kg": 0.1,
+   "material_class": "steel",
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "end_shields",
+   "name": "End shields",
+   "parent_id": "product",
+   "reference_mass_kg": 4.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "end_shields.1",
+   "name": "End shields: aluminium front end shield",
+   "parent_id": "end_shields",
+   "reference_mass_kg": 2.3,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "end_shields.2",
+   "name": "End shields: aluminium rear end shield",
+   "parent_id": "end_shields",
+   "reference_mass_kg": 1.9,
+   "material_class": "aluminium",
+   "primary_partition_member": false,
+   "process": "sheet stamping and anodising",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "bearings_and_seals",
+   "name": "Bearings and seals",
+   "parent_id": "product",
+   "reference_mass_kg": 0.97,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "bearings_and_seals.1",
+   "name": "Bearings and seals: steel ball bearings",
+   "parent_id": "bearings_and_seals",
+   "reference_mass_kg": 0.9,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "forging, machining and heat treatment",
+   "process_kwh_per_kg": 3.5
+  },
+  {
+   "node_id": "bearings_and_seals.2",
+   "name": "Bearings and seals: rubber shaft seals",
+   "parent_id": "bearings_and_seals",
+   "reference_mass_kg": 0.05,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "rubber mixing, moulding and vulcanising",
+   "process_kwh_per_kg": 2.0
+  },
+  {
+   "node_id": "bearings_and_seals.3",
+   "name": "Bearings and seals: bearing grease",
+   "parent_id": "bearings_and_seals",
+   "reference_mass_kg": 0.02,
+   "material_class": null,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "terminals_and_sensors",
+   "name": "Terminals and sensors",
+   "parent_id": "product",
+   "reference_mass_kg": 0.77,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "terminals_and_sensors.1",
+   "name": "Terminals and sensors: copper terminal block",
+   "parent_id": "terminals_and_sensors",
+   "reference_mass_kg": 0.3,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "terminals_and_sensors.2",
+   "name": "Terminals and sensors: plastic terminal cover",
+   "parent_id": "terminals_and_sensors",
+   "reference_mass_kg": 0.1,
+   "material_class": "plastic",
+   "primary_partition_member": false,
+   "process": "injection moulding",
+   "process_kwh_per_kg": 1.5
+  },
+  {
+   "node_id": "terminals_and_sensors.3",
+   "name": "Terminals and sensors: resolver position sensor",
+   "parent_id": "terminals_and_sensors",
+   "reference_mass_kg": 0.3,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "terminals_and_sensors.3.1",
+   "name": "Terminals and sensors: resolver position sensor: electrical steel laminations",
+   "parent_id": "terminals_and_sensors.3",
+   "reference_mass_kg": 0.18,
+   "primary_partition_member": false,
+   "material_class": "steel"
+  },
+  {
+   "node_id": "terminals_and_sensors.3.2",
+   "name": "Terminals and sensors: resolver position sensor: copper windings",
+   "parent_id": "terminals_and_sensors.3",
+   "reference_mass_kg": 0.09,
+   "primary_partition_member": false,
+   "material_class": "copper"
+  },
+  {
+   "node_id": "terminals_and_sensors.3.3",
+   "name": "Terminals and sensors: resolver position sensor: polyamide housing",
+   "parent_id": "terminals_and_sensors.3",
+   "reference_mass_kg": 0.03,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "terminals_and_sensors.4",
+   "name": "Terminals and sensors: temperature sensors",
+   "parent_id": "terminals_and_sensors",
+   "reference_mass_kg": 0.02,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "terminals_and_sensors.4.1",
+   "name": "Terminals and sensors: temperature sensors: polyamide housing",
+   "parent_id": "terminals_and_sensors.4",
+   "reference_mass_kg": 0.007,
+   "primary_partition_member": false,
+   "material_class": "plastic"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board",
+   "parent_id": "terminals_and_sensors.4",
+   "reference_mass_kg": 0.005,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.1",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: bare printed circuit board",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.0021,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.2",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: integrated circuit packages (chips)",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.0005,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.3",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: passive components (capacitors, resistors, inductors)",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.0008,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.4",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: connectors and sockets",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.0011,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.5",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: solder",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.00015,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.2.6",
+   "name": "Terminals and sensors: temperature sensors: sensor circuit board: board-mounted steel shields",
+   "parent_id": "terminals_and_sensors.4.2",
+   "reference_mass_kg": 0.00035,
+   "primary_partition_member": false,
+   "material_class": "pcb"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.3",
+   "name": "Terminals and sensors: temperature sensors: copper lead wires",
+   "parent_id": "terminals_and_sensors.4",
+   "reference_mass_kg": 0.005,
+   "primary_partition_member": false,
+   "material_class": "copper"
+  },
+  {
+   "node_id": "terminals_and_sensors.4.4",
+   "name": "Terminals and sensors: temperature sensors: stainless steel probe sleeve",
+   "parent_id": "terminals_and_sensors.4",
+   "reference_mass_kg": 0.003,
+   "primary_partition_member": false,
+   "material_class": "steel"
+  },
+  {
+   "node_id": "terminals_and_sensors.5",
+   "name": "Terminals and sensors: sensor cable",
+   "parent_id": "terminals_and_sensors",
+   "reference_mass_kg": 0.05,
+   "material_class": "copper",
+   "primary_partition_member": false,
+   "process": "wire drawing and enamelling",
+   "process_kwh_per_kg": 1.0
+  },
+  {
+   "node_id": "fasteners",
+   "name": "Fasteners",
+   "parent_id": "product",
+   "reference_mass_kg": 0.4,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "fasteners.1",
+   "name": "Fasteners: steel bolts",
+   "parent_id": "fasteners",
+   "reference_mass_kg": 0.4,
+   "material_class": "steel",
+   "primary_partition_member": false,
+   "process": "sheet stamping, machining and plating",
+   "process_kwh_per_kg": 0.6
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "manufacturing",
+   "name": "Stator core: stamping and stacking of laminations",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 15.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 1.52,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Stator winding: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 7.9,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 23.7,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.316,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.632,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Rotor: stamping and stacking of laminations",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 7.2,
+     "unit": "kWh"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.72,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Rotor: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 19.25,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 16.5,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.44,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Housing: die casting and machining",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 48.0,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for melting",
+     "amount": 60.0,
+     "unit": "MJ"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.96,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "End shields: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 6.3,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.168,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.336,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Bearings and seals: forging, machining and heat treatment",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 3.15,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 2.7,
+     "unit": "MJ"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.072,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping and anodising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.9,
+     "unit": "kWh"
+    },
+    {
+     "name": "Sulfuric acid for anodising",
+     "amount": 0.024,
+     "unit": "kg"
+    },
+    {
+     "name": "Aluminium scrap to recycling",
+     "amount": 0.048,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.1,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 0.15,
+     "unit": "MJ"
+    },
+    {
+     "name": "Rubber scrap to incineration",
+     "amount": 0.004,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: wire drawing and enamelling",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.35,
+     "unit": "kWh"
+    },
+    {
+     "name": "Natural gas for process heat",
+     "amount": 1.05,
+     "unit": "MJ"
+    },
+    {
+     "name": "Wire enamel (polyesterimide varnish)",
+     "amount": 0.014,
+     "unit": "kg"
+    },
+    {
+     "name": "Copper scrap to recycling",
+     "amount": 0.028,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: injection moulding",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.15,
+     "unit": "kWh"
+    },
+    {
+     "name": "Plastic scrap to recycling",
+     "amount": 0.008,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "flows": [
+    {
+     "name": "Electricity for part manufacturing",
+     "amount": 0.24,
+     "unit": "kWh"
+    },
+    {
+     "name": "Zinc for electroplating",
+     "amount": 0.016,
+     "unit": "kg"
+    },
+    {
+     "name": "Steel scrap to recycling",
+     "amount": 0.032,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Sub-assembly of the modules",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 18.99,
+     "unit": "kWh"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Final assembly, filling and functional testing of the product",
+   "flows": [
+    {
+     "name": "Electricity for assembly",
+     "amount": 31.84,
+     "unit": "kWh"
+    },
+    {
+     "name": "Rejected units to recycling",
+     "amount": 0.633,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packaging of the product",
+   "flows": [
+    {
+     "name": "Corrugated cardboard box",
+     "amount": 1.959,
+     "unit": "kg"
+    },
+    {
+     "name": "Expanded polystyrene cushioning",
+     "amount": 0.816,
+     "unit": "kg"
+    },
+    {
+     "name": "Polyethylene film and bags",
+     "amount": 0.327,
+     "unit": "kg"
+    },
+    {
+     "name": "Printed manual and labels",
+     "amount": 0.163,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of parts and materials to the assembly plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 31.64,
+     "unit": "tkm"
+    }
+   ]
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Stator core: stamping and stacking of laminations",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Stator winding: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Rotor: stamping and stacking of laminations",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Rotor: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Housing: die casting and machining",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "End shields: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Bearings and seals: forging, machining and heat treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Small parts: sheet stamping and anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Small parts: rubber mixing, moulding and vulcanising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Small parts: wire drawing and enamelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Small parts: injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Small parts: sheet stamping, machining and plating",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Sub-assembly of the modules",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Final assembly, filling and functional testing of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Packaging of the product",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Transport of parts and materials to the assembly plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Aluminium scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Copper scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Corrugated cardboard box",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Electricity for assembly",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Electricity for part manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Expanded polystyrene cushioning",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Natural gas for melting",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Natural gas for process heat",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Plastic scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Polyethylene film and bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Printed manual and labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Rejected units to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Rubber scrap to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_31",
+   "name": "Steel scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_32",
+   "name": "Sulfuric acid for anodising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_33",
+   "name": "Wire enamel (polyesterimide varnish)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_34",
+   "name": "Zinc for electroplating",
+   "stage": null
+  }
+ ],
+ "material_composition_kg": {
+  "aluminium": 16.8,
+  "copper": 8.345,
+  "other_metals": 1.9,
+  "pcb": 0.005,
+  "plastic": 0.837,
+  "steel": 35.083
+ },
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 63.29,
+  "members": [
+   "stator_core",
+   "stator_winding",
+   "rotor",
+   "housing",
+   "end_shields",
+   "bearings_and_seals",
+   "terminals_and_sensors",
+   "fasteners"
+  ],
+  "members_with_mass": 8,
+  "sum_kg": 63.29,
+  "closes": true
+ }
+}

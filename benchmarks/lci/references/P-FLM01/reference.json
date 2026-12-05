@@ -1,0 +1,372 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-FLM01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Printed LDPE carrier bags",
+   "parent_id": null,
+   "reference_mass_kg": 1030,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "LDPE film bags",
+   "parent_id": "product",
+   "reference_mass_kg": 1000,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c1.1",
+   "name": "LDPE",
+   "parent_id": "c1",
+   "reference_mass_kg": 950,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.2",
+   "name": "Colour masterbatch",
+   "parent_id": "c1",
+   "reference_mass_kg": 30,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1.3",
+   "name": "Dried printing ink",
+   "parent_id": "c1",
+   "reference_mass_kg": 20,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c2",
+   "name": "Cardboard boxes",
+   "parent_id": "product",
+   "reference_mass_kg": 30,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of granulate to the plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Blown film extrusion",
+   "flows": [
+    {
+     "name": "LDPE granulate",
+     "amount": 970,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Colour masterbatch",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 450,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling water",
+     "amount": 200,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Corona treatment",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 10,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Flexographic printing and drying",
+   "flows": [
+    {
+     "name": "Printing ink",
+     "amount": 25,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Ethyl acetate solvent",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 60,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Volatile organic compounds",
+     "amount": 10,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Bag making: cutting and sealing",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 80,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Trim and start-up scrap",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Regranulation of internal scrap",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Packing in boxes and palletising",
+   "flows": [
+    {
+     "name": "Cardboard boxes",
+     "amount": 30,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wooden pallets",
+     "amount": 15,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Distribution to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 300,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Disposal of used bags",
+   "flows": [
+    {
+     "name": "Film to incineration",
+     "amount": 600,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Film to landfill",
+     "amount": 300,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Film to recycling",
+     "amount": 100,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "LDPE granulate",
+   "amount": 970,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 615,
+   "unit": "kWh"
+  },
+  {
+   "name": "Trim and start-up scrap",
+   "amount": 40,
+   "unit": "kg"
+  },
+  {
+   "name": "Volatile organic compounds",
+   "amount": 10,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of granulate to the plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Blown film extrusion",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Corona treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Flexographic printing and drying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Bag making: cutting and sealing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Regranulation of internal scrap",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Packing in boxes and palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Distribution to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Disposal of used bags",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Cardboard boxes",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Colour masterbatch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Cooling water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Ethyl acetate solvent",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Film to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Film to landfill",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Film to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "LDPE granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Printing ink",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Trim and start-up scrap",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Volatile organic compounds",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1030,
+  "members": [
+   "c1",
+   "c2"
+  ],
+  "members_with_mass": 2,
+  "sum_kg": 1030,
+  "closes": true
+ }
+}

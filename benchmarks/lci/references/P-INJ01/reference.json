@@ -1,0 +1,287 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-INJ01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Injection-moulded polypropylene transport crate",
+   "parent_id": null,
+   "reference_mass_kg": 1800,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Polypropylene",
+   "parent_id": "product",
+   "reference_mass_kg": 1760,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Colour masterbatch",
+   "parent_id": "product",
+   "reference_mass_kg": 36,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "In-mould labels",
+   "parent_id": "product",
+   "reference_mass_kg": 4,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of granulate to the moulding plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 550,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drying, dosing and mixing of granulate",
+   "flows": [
+    {
+     "name": "Polypropylene granulate",
+     "amount": 1775,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Colour masterbatch",
+     "amount": 36,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 40,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Injection moulding",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 1980,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling water",
+     "amount": 900,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "In-mould labels",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Deflashing, inspection and regrinding",
+   "flows": [
+    {
+     "name": "Sprues and rejects (reground)",
+     "amount": 40,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Electricity",
+     "amount": 20,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Stacking and palletising",
+   "flows": [
+    {
+     "name": "Wooden pallets",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film",
+     "amount": 3,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Delivery to the user",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 450,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Recycling and disposal of worn crates",
+   "flows": [
+    {
+     "name": "Polypropylene to recycling",
+     "amount": 1400,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Plastics to incineration",
+     "amount": 400,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Polypropylene granulate",
+   "amount": 1775,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 2040,
+   "unit": "kWh"
+  },
+  {
+   "name": "Sprues and rejects (reground)",
+   "amount": 40,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of granulate to the moulding plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Drying, dosing and mixing of granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Injection moulding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Deflashing, inspection and regrinding",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Stacking and palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Delivery to the user",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Recycling and disposal of worn crates",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Colour masterbatch",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Cooling water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "In-mould labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Plastics to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Polypropylene granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Polypropylene to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Sprues and rejects (reground)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 1800,
+  "members": [
+   "c1",
+   "c2",
+   "c3"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 1800,
+  "closes": true
+ }
+}

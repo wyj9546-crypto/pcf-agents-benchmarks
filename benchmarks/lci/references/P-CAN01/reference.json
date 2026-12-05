@@ -1,0 +1,455 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-CAN01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "Aluminium beverage cans 330 mL with ends",
+   "parent_id": null,
+   "reference_mass_kg": 13.2,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "Can bodies (aluminium alloy 3104)",
+   "parent_id": "product",
+   "reference_mass_kg": 10.2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "Can ends (aluminium alloy 5182)",
+   "parent_id": "product",
+   "reference_mass_kg": 2.6,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Internal lacquer",
+   "parent_id": "product",
+   "reference_mass_kg": 0.25,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c4",
+   "name": "External coating and inks",
+   "parent_id": "product",
+   "reference_mass_kg": 0.15,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of aluminium coil to the can plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 8,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Cupping press",
+   "flows": [
+    {
+     "name": "Aluminium body stock coil",
+     "amount": 12.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Drawing lubricant (mineral oil emulsion)",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 1,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drawing, wall ironing and trimming",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 3,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Aluminium process scrap to recycling",
+     "amount": 2.3,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Washing and drying",
+   "flows": [
+    {
+     "name": "Water",
+     "amount": 60,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sulfuric acid for can washing",
+     "amount": 0.1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas",
+     "amount": 25,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Wastewater to treatment",
+     "amount": 55,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "External coating, printing and curing",
+   "flows": [
+    {
+     "name": "Printing ink",
+     "amount": 0.2,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas",
+     "amount": 15,
+     "unit": "MJ",
+     "direction": "in"
+    },
+    {
+     "name": "Volatile organic compounds",
+     "amount": 0.05,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Internal spraying and curing",
+   "flows": [
+    {
+     "name": "Internal lacquer",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Natural gas",
+     "amount": 10,
+     "unit": "MJ",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Necking, flanging and inspection",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 1.5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "End manufacturing",
+   "flows": [
+    {
+     "name": "Aluminium end stock coil",
+     "amount": 3.0,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Sealing compound",
+     "amount": 0.03,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 1,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Palletising",
+   "flows": [
+    {
+     "name": "Cardboard layer pads",
+     "amount": 1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Stretch film",
+     "amount": 0.1,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wooden pallets",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Delivery to the filling plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 5,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection and recycling of used cans",
+   "flows": [
+    {
+     "name": "Aluminium to recycling",
+     "amount": 9.2,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Aluminium to incineration",
+     "amount": 4,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "Aluminium body stock coil",
+   "amount": 12.5,
+   "unit": "kg"
+  },
+  {
+   "name": "Aluminium end stock coil",
+   "amount": 3.0,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 6.5,
+   "unit": "kWh"
+  },
+  {
+   "name": "Natural gas",
+   "amount": 50,
+   "unit": "MJ"
+  },
+  {
+   "name": "Aluminium process scrap to recycling",
+   "amount": 2.3,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of aluminium coil to the can plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Cupping press",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Drawing, wall ironing and trimming",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Washing and drying",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "External coating, printing and curing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Internal spraying and curing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Necking, flanging and inspection",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "End manufacturing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Palletising",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Delivery to the filling plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Collection and recycling of used cans",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Aluminium body stock coil",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Aluminium end stock coil",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "Aluminium process scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "Aluminium to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Aluminium to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "Cardboard layer pads",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "Drawing lubricant (mineral oil emulsion)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Internal lacquer",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Natural gas",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Printing ink",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_24",
+   "name": "Sealing compound",
+   "stage": null
+  },
+  {
+   "process_id": "outside_25",
+   "name": "Stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_26",
+   "name": "Sulfuric acid for can washing",
+   "stage": null
+  },
+  {
+   "process_id": "outside_27",
+   "name": "Volatile organic compounds",
+   "stage": null
+  },
+  {
+   "process_id": "outside_28",
+   "name": "Wastewater to treatment",
+   "stage": null
+  },
+  {
+   "process_id": "outside_29",
+   "name": "Water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_30",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 13.2,
+  "members": [
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "members_with_mass": 4,
+  "sum_kg": 13.2,
+  "closes": true
+ }
+}

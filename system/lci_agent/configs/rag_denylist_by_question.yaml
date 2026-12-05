@@ -1,0 +1,3 @@
+# Sources that online retrieval must not return, keyed by question id (question_id: [source_id, ...]).
+# Online retrieval is off in this system, so the list is empty.
+{}

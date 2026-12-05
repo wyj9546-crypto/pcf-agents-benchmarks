@@ -1,0 +1,348 @@
+{
+ "schema_version": "lci-reference/v4-process",
+ "visibility": "evaluator_only",
+ "product_id": "P-PET01",
+ "product_type": "process",
+ "source_type": "author_engineering_scenario",
+ "expert_confirmed": false,
+ "components": [
+  {
+   "node_id": "product",
+   "name": "PET beverage bottles 0.5 L with caps and labels",
+   "parent_id": null,
+   "reference_mass_kg": 27.5,
+   "primary_partition_member": false
+  },
+  {
+   "node_id": "c1",
+   "name": "PET bottle bodies",
+   "parent_id": "product",
+   "reference_mass_kg": 25,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c2",
+   "name": "HDPE caps",
+   "parent_id": "product",
+   "reference_mass_kg": 2,
+   "primary_partition_member": true
+  },
+  {
+   "node_id": "c3",
+   "name": "Polypropylene labels",
+   "parent_id": "product",
+   "reference_mass_kg": 0.5,
+   "primary_partition_member": true
+  }
+ ],
+ "lifecycle": [
+  {
+   "stage": "upstream_transport",
+   "name": "Transport of resins to the plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 10,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Drying of PET granulate",
+   "flows": [
+    {
+     "name": "PET granulate",
+     "amount": 25.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Injection moulding of preforms",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 15,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Cooling water",
+     "amount": 50,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "PET scrap to recycling",
+     "amount": 0.4,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Stretch blow moulding of bottles",
+   "flows": [
+    {
+     "name": "Electricity",
+     "amount": 12,
+     "unit": "kWh",
+     "direction": "in"
+    },
+    {
+     "name": "Compressed air (electricity)",
+     "amount": 8,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Injection moulding of caps",
+   "flows": [
+    {
+     "name": "HDPE granulate",
+     "amount": 2.05,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Electricity",
+     "amount": 2.5,
+     "unit": "kWh",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "manufacturing",
+   "name": "Labelling",
+   "flows": [
+    {
+     "name": "Polypropylene labels",
+     "amount": 0.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Label glue",
+     "amount": 0.02,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "packaging",
+   "name": "Palletising with layer pads and film",
+   "flows": [
+    {
+     "name": "Cardboard layer pads",
+     "amount": 1.5,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "LDPE stretch film",
+     "amount": 0.3,
+     "unit": "kg",
+     "direction": "in"
+    },
+    {
+     "name": "Wooden pallets",
+     "amount": 2,
+     "unit": "kg",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "distribution_transport",
+   "name": "Delivery to the filling plant",
+   "flows": [
+    {
+     "name": "Road freight",
+     "amount": 5,
+     "unit": "tkm",
+     "direction": "in"
+    }
+   ]
+  },
+  {
+   "stage": "end_of_life",
+   "name": "Collection, recycling and disposal of used bottles",
+   "flows": [
+    {
+     "name": "PET to recycling",
+     "amount": 14,
+     "unit": "kg",
+     "direction": "out"
+    },
+    {
+     "name": "Plastics to incineration",
+     "amount": 13.5,
+     "unit": "kg",
+     "direction": "out"
+    }
+   ]
+  }
+ ],
+ "key_flows": [
+  {
+   "name": "PET granulate",
+   "amount": 25.5,
+   "unit": "kg"
+  },
+  {
+   "name": "Electricity",
+   "amount": 34.5,
+   "unit": "kWh"
+  },
+  {
+   "name": "HDPE granulate",
+   "amount": 2.05,
+   "unit": "kg"
+  }
+ ],
+ "outside_bom": [
+  {
+   "process_id": "outside_1",
+   "name": "Transport of resins to the plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_2",
+   "name": "Drying of PET granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_3",
+   "name": "Injection moulding of preforms",
+   "stage": null
+  },
+  {
+   "process_id": "outside_4",
+   "name": "Stretch blow moulding of bottles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_5",
+   "name": "Injection moulding of caps",
+   "stage": null
+  },
+  {
+   "process_id": "outside_6",
+   "name": "Labelling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_7",
+   "name": "Palletising with layer pads and film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_8",
+   "name": "Delivery to the filling plant",
+   "stage": null
+  },
+  {
+   "process_id": "outside_9",
+   "name": "Collection, recycling and disposal of used bottles",
+   "stage": null
+  },
+  {
+   "process_id": "outside_10",
+   "name": "Cardboard layer pads",
+   "stage": null
+  },
+  {
+   "process_id": "outside_11",
+   "name": "Compressed air (electricity)",
+   "stage": null
+  },
+  {
+   "process_id": "outside_12",
+   "name": "Cooling water",
+   "stage": null
+  },
+  {
+   "process_id": "outside_13",
+   "name": "Electricity",
+   "stage": null
+  },
+  {
+   "process_id": "outside_14",
+   "name": "HDPE granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_15",
+   "name": "LDPE stretch film",
+   "stage": null
+  },
+  {
+   "process_id": "outside_16",
+   "name": "Label glue",
+   "stage": null
+  },
+  {
+   "process_id": "outside_17",
+   "name": "PET granulate",
+   "stage": null
+  },
+  {
+   "process_id": "outside_18",
+   "name": "PET scrap to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_19",
+   "name": "PET to recycling",
+   "stage": null
+  },
+  {
+   "process_id": "outside_20",
+   "name": "Plastics to incineration",
+   "stage": null
+  },
+  {
+   "process_id": "outside_21",
+   "name": "Polypropylene labels",
+   "stage": null
+  },
+  {
+   "process_id": "outside_22",
+   "name": "Road freight",
+   "stage": null
+  },
+  {
+   "process_id": "outside_23",
+   "name": "Wooden pallets",
+   "stage": null
+  }
+ ],
+ "primary_mass_partition": {
+  "anchor": "product",
+  "denominator_kg": 27.5,
+  "members": [
+   "c1",
+   "c2",
+   "c3"
+  ],
+  "members_with_mass": 3,
+  "sum_kg": 27.5,
+  "closes": true
+ }
+}
